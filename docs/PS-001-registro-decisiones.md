@@ -202,6 +202,7 @@ Se tomaron en el *Prompt maestro de contexto v1.0* y se migraron desde el análi
 | P-09 | Evaluar un monolito modular como arquitectura inicial | Pendiente; se decide en PS-050 después del piloto |
 | P-10 | Tratar el código existente (`backend/`, `frontend/`, `database/`) como prototipo congelado: no se le agregan funciones y el modelo de dominio del MVP se rediseña desde PS-020/PS-021 | **Aprobada** → D-21 |
 | P-11 | Para el MVP, evaluar .NET con páginas generadas en servidor (Razor Pages o Blazor) en lugar de Angular, por D-14 | Pendiente; insumo para P-09 y PS-050 |
+| P-12 | Regla con pocos candidatos: si hay 2 se presentan los 2, diciendo que son los disponibles; si hay 1 se presenta y se ofrece esperar a un segundo candidato hasta 48 h; si hay 0 se informa con honestidad, se ofrece avisar cuando haya uno y nunca se rellena con prestadores no verificados ni de otra especialidad. Durante el piloto se presentan 2–3 candidatos, no 3–5, por la oferta disponible | Pendiente; se propone en PS-010 (resuelve la inconsistencia 5 del análisis y apoya R-02) |
 
 ### Contexto de P-10
 

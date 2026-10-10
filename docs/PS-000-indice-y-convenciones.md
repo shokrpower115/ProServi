@@ -39,7 +39,7 @@
 | PS-001 | [Registro de decisiones](PS-001-registro-decisiones.md) | Aprobado 1.0 | — |
 | PS-002 | [Registro de hipótesis y experimentos](PS-002-registro-hipotesis.md) | Aprobado 1.0 | — |
 | PS-003 | [Registro de riesgos](PS-003-registro-riesgos.md) | Aprobado 1.0 | — |
-| PS-010 | Definición de producto | Pendiente | PS-001, PS-002 |
+| PS-010 | [Definición de producto](PS-010-definicion-producto.md) | Borrador 0.9 | PS-001, PS-002 |
 | PS-011 | Plan de validación (entrevistas, piloto manual, embudo) | Pendiente | PS-010 |
 | PS-012 | Investigación de mercado local | Pendiente (requiere entrevistas) | PS-011 |
 | PS-020 | Especificación funcional | Pendiente (después del piloto) | PS-010, PS-012 |
@@ -56,6 +56,7 @@
 | Ubicación | Qué es | Vigencia |
 |---|---|---|
 | `docs/fuentes/ProServi-Análisis de continuidad del proyecto.pdf` | Análisis de continuidad (2026-10-09), basado en el *Prompt maestro de contexto v1.0* | Documento base. Sus PROPUESTAS solo valen si se aprobaron en PS-001 |
+| `docs/bitacora/` | Cortes de sesión: el contexto para retomar el trabajo | Resumen; lo vigente está en los PS-NNN |
 | `docs/archivo/2026-03-prototipo/` | 16 documentos de la visión anterior (catálogo, escrow, disputas) | **No vigente.** Solo insumo histórico |
 | `backend/`, `frontend/`, `database/` | Prototipo de código: login y registro (.NET 9 + Angular 21 + PostgreSQL) | **Congelado** (D-21). No se le agregan funciones |
 
@@ -74,7 +75,7 @@ Horizonte: unas 13 semanas, hasta enero de 2027 aproximadamente. Sin código de 
 
 - [x] E-01: decisiones 1 a 6 de la sección 8 respondidas (D-14 a D-20)
 - [x] E-02: PS-000 a PS-003 aprobados (1.0)
-- [ ] E-03: PS-010 Definición de producto v0.9
+- [x] E-03: PS-010 Definición de producto v0.9 (pendiente de revisión)
 - [ ] E-04: PS-011 Plan de validación
 - [ ] Cambiar la contraseña de PostgreSQL expuesta en el historial de Git (R-15)
 - [ ] Reclutar 2 plomeros y 1 electricista (R-02)
