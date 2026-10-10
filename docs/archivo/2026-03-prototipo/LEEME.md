@@ -2,7 +2,7 @@
 
 > **No vigente.** Esta carpeta es solo para consulta histórica.
 
-Estos documentos describen la visión anterior de ProServi: búsqueda por catálogo (especialidad + ciudad), un solo sello de "verificado", pagos con escrow, tarjetas guardadas y disputas. Acompañaban al prototipo de código del commit `f1c0175`.
+Estos documentos describen la visión anterior de ProServi: búsqueda por catálogo (especialidad + ciudad), un solo sello de "verificado", pagos con escrow, tarjetas guardadas y disputas. Acompañaban al prototipo de código del commit `e440a7d`.
 
 El 2026-10-09 se revisaron contra el *Análisis de continuidad del proyecto* (`docs/fuentes/`) y **no se apegan** a las decisiones vigentes, en particular D-04, D-05, D-07, D-13 y D-18. Ver [PS-001](../../PS-001-registro-decisiones.md).
 

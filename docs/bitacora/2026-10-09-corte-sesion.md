@@ -24,13 +24,13 @@ Se aprobó un plan de unas 13 semanas, hasta enero de 2027 aproximadamente:
 ## 2. Qué se hizo en esta sesión
 
 1. **Revisión del código existente contra el análisis de continuidad.** Conclusión: el código no se apega. Se construyó en torno a búsqueda por catálogo, un solo booleano `IsVerified`, reseñas en un solo sentido, pagos, escrow y tarjetas guardadas, y solo funcionan el login y el registro. Ahora es un **prototipo congelado** (D-21).
-2. **Higiene del repositorio** (commit `c716df1`):
+2. **Higiene del repositorio** (commit `2889772`):
    - `.gitignore` en la raíz;
    - `bin/` y `obj/` ya no se versionan;
    - los secretos se movieron a `dotnet user-secrets`;
    - se generó una clave JWT nueva.
 3. **Decisiones de la sección 8 respondidas** (D-14 a D-20) y P-10 aprobada (D-21).
-4. **Documentación base** (commit `bfbc87e`):
+4. **Documentación base** (commit `7168b2a`):
    - PS-000 a PS-003 en versión 1.0;
    - `Documentacion/` archivada en `docs/archivo/2026-03-prototipo/`;
    - el PDF del análisis guardado en `docs/fuentes/`.
@@ -60,7 +60,7 @@ Detalle completo en [PS-001](../PS-001-registro-decisiones.md).
 
 ### Acciones del fundador
 
-- [ ] **Cambiar la contraseña de PostgreSQL** expuesta en el commit `f1c0175`, que ya está en GitHub (R-15). Después, actualizarla con `dotnet user-secrets set "ConnectionStrings:DefaultConnection" "...Password=NUEVA;" --project backend/ProServi.Api`.
+- [ ] **Cambiar la contraseña de PostgreSQL**: estuvo publicada en el repo anterior, que ya se eliminó (R-15). Después, actualizarla con `dotnet user-secrets set "ConnectionStrings:DefaultConnection" "...Password=NUEVA;" --project backend/ProServi.Api`.
 - [ ] Reclutar **2 plomeros y 1 electricista**. Hoy se conocen 1 plomero, 2 electricistas y 3 técnicos de aire acondicionado, sin contar al familiar experto (R-02).
 - [ ] Agendar una sesión con el asesor experto para el primer árbol de preguntas del formulario guiado.
 - [ ] Ahorrar o reservar presupuesto para la asesoría legal: aviso de privacidad y términos mínimos (E-05, R-11).
@@ -76,6 +76,13 @@ Detalle completo en [PS-001](../PS-001-registro-decisiones.md).
 
 ## 5. Estado del repositorio al corte
 
-- Rama: `CreacionProyecto`. Los commits `c716df1` y `bfbc87e` son locales y **no se han subido a GitHub**.
+- Remoto: `https://github.com/shokrpower115/ProServi.git` (privado). El repo anterior, `MilyDab`, se eliminó.
+- El historial se **reescribió antes del primer push**: se quitaron la contraseña y la clave JWT antiguas de los `appsettings.json` del primer commit. Los identificadores actuales son:
+  - `e440a7d`: login básico (antes `f1c0175`)
+  - `2889772`: higiene (antes `c716df1`)
+  - `7168b2a`: documentación base (antes `bfbc87e`)
+  - `1b096ba`: corte (antes `039ebd7`)
+- Hay un respaldo local del historial original, que **contiene la contraseña**, en `C:\dev\ProServi-respaldo-historial-2026-10-09.bundle`. Se puede borrar cuando se confirme que todo está bien.
+- Ramas subidas: `main` y `CreacionProyecto`.
 - Commit de corte: PS-010 (borrador 0.9), P-12, la actualización del índice y esta bitácora. No queda nada pendiente de commit.
 - Los secretos de desarrollo están en `dotnet user-secrets` del proyecto `backend/ProServi.Api`. PostgreSQL no estaba corriendo en esta máquina al momento de la verificación.

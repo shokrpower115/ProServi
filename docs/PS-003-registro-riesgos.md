@@ -31,7 +31,7 @@
 | R-12 | Arquitectura sobredimensionada o elegida por moda | Técnico | Media | Medio | Baja | Abierto (ya ocurrió en el prototipo; congelado por D-21) |
 | R-13 | Dependencia de una sola persona (el fundador) para operación y desarrollo | Operativo | **Alta** (confirmada por D-14) | Alto | Media | Abierto |
 | R-14 | Conflicto de interés: un familiar del fundador es prestador del piloto | Reputación / validación | Media | Alto | Media | Mitigado (D-17) |
-| R-15 | Credenciales expuestas en el historial de Git | Seguridad | Ocurrido | Medio | Baja | **Acción pendiente** |
+| R-15 | Credenciales expuestas en el historial de Git | Seguridad | Ocurrido | Medio | Baja | Historial limpio; **falta cambiar la contraseña** |
 
 ---
 
@@ -106,8 +106,10 @@
 - Sus trabajos se miden aparte (D-17).
 
 ### R-15 — Credenciales en el historial de Git
-- **Qué ocurrió:** la contraseña de PostgreSQL y una clave JWT quedaron en `appsettings.json` en el commit `f1c0175`, que ya está publicado en `origin/CreacionProyecto`. El repositorio parece privado.
-- **Hecho (commit `c716df1`):**
-  - Los secretos se movieron a `dotnet user-secrets`.
-  - Se generó una clave JWT nueva.
-- **Pendiente:** cambiar la contraseña de PostgreSQL y actualizarla con `dotnet user-secrets`. No se reescribió el historial de Git; si el repositorio se hace público, conviene evaluarlo.
+- **Qué ocurrió:** la contraseña de PostgreSQL y una clave JWT quedaron en `appsettings.json` en el primer commit de código. Ese commit se publicó en el repositorio privado anterior (`MilyDab`).
+- **Hecho:**
+  - Los secretos se movieron a `dotnet user-secrets` y se generó una clave JWT nueva (commit `2889772`).
+  - El 2026-10-09 se eliminó el repositorio anterior.
+  - Antes del primer push al repositorio nuevo (`ProServi`, privado), se reescribió el historial para quitar ambos secretos.
+  - Queda un respaldo local del historial original, que contiene la contraseña: `C:\dev\ProServi-respaldo-historial-2026-10-09.bundle`. Se borra cuando se confirme que todo está bien.
+- **Pendiente:** cambiar la contraseña de PostgreSQL, porque estuvo publicada, y actualizarla con `dotnet user-secrets`.
