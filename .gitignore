@@ -1,0 +1,31 @@
+# ===== .NET =====
+[Bb]in/
+[Oo]bj/
+*.user
+*.suo
+*.rsuser
+.vs/
+TestResults/
+*.log
+
+# Configuración local con secretos (usar dotnet user-secrets o variables de entorno)
+appsettings.Local.json
+appsettings.*.Local.json
+.env
+.env.*
+
+# ===== Node / Angular =====
+node_modules/
+.angular/
+dist/
+out-tsc/
+coverage/
+
+# ===== IDEs =====
+.idea/
+*.swp
+
+# ===== Sistema operativo =====
+.DS_Store
+Thumbs.db
+desktop.ini

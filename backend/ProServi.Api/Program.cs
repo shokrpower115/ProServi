@@ -15,14 +15,22 @@ var builder = WebApplication.CreateBuilder(args);
 builder.Services.AddControllers();
 
 // Base de Datos
+// Los secretos no viven en appsettings.json: usar dotnet user-secrets (desarrollo) o variables de entorno
 var connectionString = builder.Configuration.GetConnectionString("DefaultConnection");
+if (string.IsNullOrWhiteSpace(connectionString))
+    throw new InvalidOperationException(
+        "Falta ConnectionStrings:DefaultConnection. Configúrala con: dotnet user-secrets set \"ConnectionStrings:DefaultConnection\" \"<cadena>\"");
 builder.Services.AddDbContext<ProServiDbContext>(options =>
     options.UseNpgsql(connectionString)
 );
 
 // Configuración JWT
 var jwtSettings = builder.Configuration.GetSection("JwtSettings");
-var secretKey = Encoding.ASCII.GetBytes(jwtSettings["SecretKey"]);
+var secretKeyValue = jwtSettings["SecretKey"];
+if (string.IsNullOrWhiteSpace(secretKeyValue) || secretKeyValue.Length < 32)
+    throw new InvalidOperationException(
+        "Falta JwtSettings:SecretKey (mínimo 32 caracteres). Configúrala con: dotnet user-secrets set \"JwtSettings:SecretKey\" \"<clave>\"");
+var secretKey = Encoding.ASCII.GetBytes(secretKeyValue);
 
 builder.Services.AddAuthentication(options =>
 {
