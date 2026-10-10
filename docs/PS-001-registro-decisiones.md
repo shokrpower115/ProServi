@@ -1,0 +1,215 @@
+# PS-001 — Registro de decisiones
+
+| Campo | Valor |
+|---|---|
+| Estado | Aprobado 1.0 |
+| Fecha | 2026-10-09 |
+| Responsable | Moisés Barraza (fundador) |
+| Depende de | — |
+
+**Propósito:** ser el único lugar donde viven las decisiones de ProServi. Cada una tiene un ID estable (`D-NN`), su contexto, las alternativas consideradas y su historial. Los demás documentos solo las citan.
+
+**Reglas:**
+- Una decisión no se borra. Si cambia, se marca como *Reemplazada por D-NN* y se crea una nueva.
+- Las propuestas (`P-NN`) no son decisiones mientras no aparezcan aquí como *Aprobada*.
+
+---
+
+## 1. Resumen
+
+| ID | Decisión | Fecha | Estado |
+|---|---|---|---|
+| D-01 | ProServi es independiente de FEM y de otros proyectos | Prompt maestro v1.0 | Vigente |
+| D-02 | Eslogan: "ProServi, tu contacto profesional a un click de distancia" | Prompt maestro v1.0 | Vigente |
+| D-03 | Mercado inicial: Culiacán, Sinaloa | Prompt maestro v1.0 | Vigente |
+| D-04 | El usuario empieza por su problema, con opción "No sé" | Prompt maestro v1.0 | Vigente |
+| D-05 | ProServi recomienda; el cliente decide | Prompt maestro v1.0 | Vigente |
+| D-06 | Portafolio declarado ≠ historial verificado | Prompt maestro v1.0 | Vigente |
+| D-07 | Identidad, credenciales, experiencia y reputación son conceptos separados | Prompt maestro v1.0 | Vigente |
+| D-08 | Usuario inicial: problemas no urgentes | Prompt maestro v1.0 | Vigente |
+| D-09 | No se prometen garantías inexistentes | Prompt maestro v1.0 | Vigente |
+| D-10 | La publicidad compra exposición, nunca reputación | Prompt maestro v1.0 | Vigente |
+| D-11 | Pilares de marca: cercanía, confianza, seguridad | Prompt maestro v1.0 | Vigente |
+| D-12 | Dirección visual: base gris; azul y verde para acciones | Prompt maestro v1.0 | Vigente (preliminar) |
+| D-13 | Evaluación bilateral cliente ↔ prestador | Prompt maestro v1.0 | Vigente |
+| D-14 | Recursos del proyecto: fundador único, 10–20 h/semana, $500–2,000 MXN/mes | 2026-10-09 | Vigente |
+| D-15 | Validar con piloto manual antes de construir; horizonte de unas 13 semanas | 2026-10-09 | Vigente |
+| D-16 | Especialidades: plomería, electricidad residencial y aire acondicionado; servicio en toda la ciudad | 2026-10-09 | Vigente |
+| D-17 | Papel del familiar experto: asesor y prestador con reglas | 2026-10-09 | Vigente |
+| D-18 | Sin comisión durante el piloto; se mide la disposición a pagar | 2026-10-09 | Vigente |
+| D-19 | Verificación mínima del prestador: "identidad comprobada" | 2026-10-09 | Vigente |
+| D-20 | Documentación en Markdown en `docs/` con convención `PS-NNN` | 2026-10-09 | Vigente |
+| D-21 | El código existente es un prototipo congelado | 2026-10-09 | Vigente |
+
+---
+
+## 2. Decisiones del prompt maestro (D-01 a D-13)
+
+Se tomaron en el *Prompt maestro de contexto v1.0* y se migraron desde el análisis de continuidad (`docs/fuentes/`).
+
+| ID | Implicación |
+|---|---|
+| D-01 | Ninguna arquitectura, modelo o convención se hereda sin evaluarla explícitamente. |
+| D-02 | Cambiarlo requiere una propuesta fundamentada. |
+| D-03 | La investigación y el reclutamiento se concentran ahí. Que sea el mejor mercado sigue siendo hipótesis (H-07). |
+| D-04 | El formulario guiado es el núcleo del MVP, no un extra. |
+| D-05 | No hay asignación automática. Se necesita oferta suficiente para dar opciones (R-02). |
+| D-06 | Dos modelos de datos y dos presentaciones visuales distintas. |
+| D-07 | No existe un sello único de "verificado". |
+| D-08 | Se excluyen las emergencias, lo que simplifica los tiempos de respuesta. |
+| D-09 | Afecta marketing, términos y UX desde el primer día. |
+| D-10 | Los patrocinios van etiquetados y separados del orden orgánico. |
+| D-11 | Guían el tono y el diseño. Falta separarlos de los valores (H-09; inconsistencia 2 del análisis). |
+| D-12 | Preliminar; todavía no hay sistema de diseño. |
+| D-13 | Requiere reglas contra represalias (P-05, R-08). |
+
+---
+
+## 3. Decisiones de la sección 8 del análisis (D-14 a D-20)
+
+### D-14 — Recursos del proyecto
+
+- **Fecha:** 2026-10-09
+- **Decisión:**
+  - Fundador único, sin equipo por ahora.
+  - De 10 a 20 horas por semana, sostenidas.
+  - Presupuesto de $500 a $2,000 MXN al mes.
+  - Experiencia técnica: C#/.NET y SQL/PostgreSQL. Sin experiencia en Angular/TypeScript ni en despliegue.
+- **Implicaciones:**
+  - Cada plan se dimensiona para una persona de medio tiempo.
+  - R-13 (dependencia de una persona) sube a probabilidad alta.
+  - La asesoría legal (E-05) probablemente requiera juntar presupuesto de 1 o 2 meses.
+  - Para el MVP, el frontend y el despliegue son las áreas de mayor costo de aprendizaje (ver P-11).
+
+### D-15 — Validar antes de construir (aprueba P-01)
+
+- **Fecha:** 2026-10-09
+- **Decisión:**
+  - Piloto manual de intermediación (WhatsApp Business, formularios en línea, hoja de cálculo), con la planeación del producto **en paralelo, alimentada por casos reales**.
+  - Horizonte de unas 13 semanas (hasta enero de 2027, aproximadamente).
+  - **Sin código de producción antes de la semana 13.**
+- **Alternativas descartadas:**
+  - Planear primero 4–6 semanas y luego hacer el piloto: el piloto queda más corto y los escenarios se planean imaginados en vez de observados.
+  - Programar el MVP directamente: más lento y más caro si las hipótesis fallan (R-04).
+- **Implicaciones:** el plan semanal está en PS-000 §4. Las preguntas abiertas de §6.4 (cotización, cancelaciones, inasistencias…) se responden con evidencia del piloto.
+
+### D-16 — Especialidades y zona iniciales (resuelve E11; ajusta P-02)
+
+- **Fecha:** 2026-10-09
+- **Decisión:**
+  - Tres especialidades:
+    - **Plomería**
+    - **Electricidad residencial**
+    - **Aire acondicionado** con alcance completo: instalación, mantenimiento, limpieza y reparaciones
+  - **Servicio en toda la ciudad de Culiacán**, porque todos los prestadores tienen cómo moverse. La **difusión** se concentra en 2 o 3 sectores para controlar la demanda y poder medir por zona.
+- **Situación de la oferta al decidir** (sin contar al familiar experto, D-17):
+
+  | Especialidad | Prestadores conocidos | Mínimo antes de abrir | Brecha |
+  |---|---|---|---|
+  | Aire acondicionado | 3 | 3 | — |
+  | Electricidad residencial | 2 | 3 | Reclutar 1 |
+  | Plomería | 1 | 3 | Reclutar 2 |
+
+- **Alternativa descartada:**
+  - Dos especialidades (la recomendación original para un fundador solo).
+  - Aire acondicionado solo con mantenimiento. Se descartó porque ya hay oferta conocida y se espera demanda de instalación por el Buen Fin (H-10).
+- **Implicaciones:**
+  - El piloto cae en temporada baja de aire acondicionado (noviembre a enero), así que una demanda baja en esa especialidad no cuenta como señal negativa.
+  - Plomería se abre en cuanto haya al menos 3 prestadores, aunque eso ocurra después que las otras dos.
+  - La dirección exacta se comparte solo cuando el prestador acepta el trabajo (R-05).
+- **PENDIENTE:** elegir los 2 o 3 sectores en los que se concentrará la difusión.
+
+### D-17 — Papel del familiar experto
+
+- **Fecha:** 2026-10-09
+- **Contexto:** el padre del fundador es experto en las tres especialidades. Como prestador sin reglas, contaminaría la validación (H-03, H-04, H-08) y la confianza (D-05, D-09). Ver R-14.
+- **Decisión:**
+  - **Asesor experto:**
+    - Diseña con el fundador el árbol de preguntas del formulario guiado (D-04, R-09).
+    - Aporta cómo cotizan realmente los prestadores (E12, P-04).
+    - Ayuda a evaluar a los prestadores reclutados.
+  - **Prestador, con tres reglas:**
+    1. La relación familiar **se informa** al cliente.
+    2. **Nunca es el primer candidato por defecto.** Aparece como uno más.
+    3. **Sus trabajos se miden aparte** en las métricas del piloto.
+- **Alternativas descartadas:**
+  - Solo asesor: hay menos oferta, sobre todo en plomería.
+  - Prestador sin restricciones: compromete la validación y D-09.
+
+### D-18 — Cobro durante el piloto (aprueba P-03; resuelve E8 para el piloto)
+
+- **Fecha:** 2026-10-09
+- **Decisión:**
+  - **ProServi no cobra comisión durante el piloto.** El cliente paga directamente al prestador.
+  - Al cierre de cada trabajo se pregunta a ambas partes **cuánto pagarían y con qué esquema**.
+  - A mitad del piloto se prueba **al menos una oferta concreta** con prestadores.
+- **Alternativas descartadas:**
+  - Una comisión simbólica al prestador desde el inicio.
+  - Una comisión a ambas partes (H-05).
+  - En los dos casos, sin control del pago todo depende de la honestidad de las partes y se contamina el experimento.
+- **Implicaciones:** el MVP posterior a la semana 13 no necesita pagos en plataforma mientras no exista evidencia que lo justifique.
+
+### D-19 — Verificación mínima del prestador (resuelve E1 para el piloto)
+
+- **Fecha:** 2026-10-09
+- **Decisión:** antes de entrar al piloto, a **todo** prestador (incluido el familiar experto) se le pide:
+  - **INE revisada** en persona o por videollamada, **sin guardar copia**. Solo se registra "identidad revisada el [fecha] por [quién]".
+  - **Foto actual.**
+  - **Teléfono confirmado.**
+  - **Una referencia** de un cliente anterior.
+
+  Se muestra como **"identidad comprobada"**, y nada más. Las certificaciones se muestran aparte y solo si el prestador las presenta (D-07).
+- **Alternativas descartadas:**
+  - Agregar la constancia de no antecedentes penales: añade fricción al reclutamiento. Puede reconsiderarse según R-06.
+  - Una verificación ligera (solo teléfono y referencia): no permite decir "identidad comprobada".
+- **Implicaciones:**
+  - No guardar copias de identificaciones reduce el riesgo legal (R-11).
+  - El aviso de privacidad (E-05) sigue siendo necesario para los demás datos.
+
+### D-20 — Convención y ubicación de la documentación
+
+- **Fecha:** 2026-10-09
+- **Decisión:**
+  - Markdown en `docs/` de este repositorio, con la convención `PS-NNN` descrita en PS-000.
+  - La documentación de la visión anterior se archiva en `docs/archivo/2026-03-prototipo/` como histórico no vigente.
+  - El análisis de continuidad se guarda en `docs/fuentes/`.
+  - Se confirma el borrado de los 6 `.md` heredados de la raíz.
+
+### D-21 — El código existente es un prototipo congelado (aprueba P-10)
+
+- **Fecha:** 2026-10-09
+- **Decisión:**
+  - `backend/`, `frontend/` y `database/` se conservan como **prototipo congelado**: no se les agregan funciones.
+  - El modelo de dominio del MVP se diseña desde cero a partir de PS-020 y PS-021, alrededor del flujo *solicitud (problema) → candidatos → elección → acuerdo/diagnóstico → finalización → confirmación → evaluación bilateral*.
+- **Qué sí se permite:** mantener el prototipo compilando y aplicar correcciones de seguridad.
+- **Qué se puede rescatar más adelante:** la configuración de .NET + PostgreSQL + JWT/BCrypt, si el stack se confirma en PS-050 (P-09, P-11).
+- **Contexto:** ver la sección "Contexto de P-10".
+
+---
+
+## 4. Propuestas
+
+| ID | Propuesta | Estado |
+|---|---|---|
+| P-01 | Validar con intermediación manual antes de programar | **Aprobada** → D-15 |
+| P-02 | Lanzar con 2 o 3 especialidades y una zona acotada | **Aprobada con ajuste** → D-16 (3 especialidades; servicio en toda la ciudad con difusión acotada) |
+| P-03 | No cobrar comisión durante la validación; medir disposición a pagar | **Aprobada** → D-18 |
+| P-04 | La "visita de diagnóstico" como paso formal del flujo | Pendiente; se evaluará con evidencia del piloto (E12) |
+| P-05 | Evaluaciones bilaterales de doble ciego | Pendiente |
+| P-06 | Confirmación con plazo; estado "cerrado sin confirmar" | Pendiente; se probará en el piloto (H-06, E4) |
+| P-07 | Describir el problema y ver candidatos antes de registrarse | Pendiente; aplica al MVP |
+| P-08 | Recomendación inicial por reglas explicables, con cuota de exposición para prestadores nuevos | Pendiente; se observará en el piloto (E2) |
+| P-09 | Evaluar un monolito modular como arquitectura inicial | Pendiente; se decide en PS-050 después del piloto |
+| P-10 | Tratar el código existente (`backend/`, `frontend/`, `database/`) como prototipo congelado: no se le agregan funciones y el modelo de dominio del MVP se rediseña desde PS-020/PS-021 | **Aprobada** → D-21 |
+| P-11 | Para el MVP, evaluar .NET con páginas generadas en servidor (Razor Pages o Blazor) en lugar de Angular, por D-14 | Pendiente; insumo para P-09 y PS-050 |
+
+### Contexto de P-10
+
+La revisión del 2026-10-09 encontró que el prototipo:
+
+- implementa búsqueda por catálogo (contra D-04),
+- tiene un solo booleano `IsVerified` (contra D-07),
+- registra reseñas solo de cliente a prestador (contra D-13),
+- y ya incluye pagos, escrow y tarjetas guardadas (contra D-18).
+
+Lo que sí funciona es solo el login y el registro. Se puede rescatar la configuración de .NET + PostgreSQL + JWT/BCrypt si el stack se confirma en PS-050.
