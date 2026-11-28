@@ -13,5 +13,7 @@ El registro completo y único vive en [PS-001](PS-001-registro-decisiones.md) (D
 | 2026-11-28 | [D-27](PS-001-registro-decisiones.md#d-27--construir-primero-un-mvp-base-y-validar-sobre-él-reemplaza-d-15-y-d-26): construir primero un MVP base y validar sobre él; reemplaza D-15 y D-26 | Las fechas de diciembre complican conseguir participantes para un piloto manual |
 | 2026-11-28 | [D-28](PS-001-registro-decisiones.md#d-28--se-aprueban-p-04-a-p-08-para-el-mvp-base): se aprueban P-04 a P-08 (diagnóstico, doble ciego, confirmación en 7 días, candidatos antes de cuenta, rotación) | El MVP base las implementa; construirlas equivale a aprobarlas |
 | 2026-11-28 | [D-29](PS-001-registro-decisiones.md#d-29--alcance-y-reglas-del-mvp-base-ps-020-10): alcance y reglas del MVP base (PS-020 1.0) | Base para decidir el stack en PS-050 |
+| 2026-11-28 | [D-30](PS-001-registro-decisiones.md#d-30--stack-y-arquitectura-del-mvp-base-aprueba-p-09-y-p-11): stack del MVP base: monolito modular, Razor Pages + htmx, .NET 10, PostgreSQL, Identity, Azure | Lo puede construir y operar una persona que domina .NET, dentro del presupuesto |
+| 2026-11-28 | [D-31](PS-001-registro-decisiones.md#d-31--calendario-de-construcción-y-periodo-de-prueba-resuelve-el-pendiente-de-d-27): construcción del 2026-12-07 al 2027-03-14; prueba del 2027-03-15 al 2027-05-09; puerta la semana del 2027-05-10 | Extremo alto de la estimación de PS-050, por las fiestas |
 
 Decisiones anteriores (D-01 a D-21): ver el [resumen de PS-001](PS-001-registro-decisiones.md#1-resumen).

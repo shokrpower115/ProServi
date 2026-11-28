@@ -2,7 +2,7 @@
 
 | Campo | Valor |
 |---|---|
-| Estado | Aprobado 1.3 (D-22 a D-29) |
+| Estado | Aprobado 1.4 (D-22 a D-31) |
 | Fecha | 2026-11-28 |
 | Responsable | Moisés Barraza (fundador) |
 | Depende de | — |
@@ -48,6 +48,8 @@
 | D-27 | Construir primero un MVP base y validar sobre él (reemplaza D-15 y D-26) | 2026-11-28 | Vigente |
 | D-28 | Se aprueban P-04 a P-08 para el MVP base | 2026-11-28 | Vigente |
 | D-29 | Alcance y reglas del MVP base (PS-020 1.0) | 2026-11-28 | Vigente |
+| D-30 | Stack y arquitectura del MVP base (PS-050 1.0; aprueba P-09 y P-11) | 2026-11-28 | Vigente |
+| D-31 | Calendario: construcción desde el 2026-12-07; periodo de prueba objetivo desde el 2027-03-15 | 2026-11-28 | Vigente |
 
 ---
 
@@ -320,6 +322,38 @@ Se tomaron en el *Prompt maestro de contexto v1.0* y se migraron desde el análi
   - Además, como quedó en PS-020: árbol de preguntas como configuración editable, perfil del prestador visible solo dentro de la presentación de candidatos y notificaciones solo por correo, con el contacto directo por WhatsApp mediante enlace `wa.me`.
 - **Implicaciones:** PS-050 diseña el stack y el modelo de datos sobre esta especificación. Las reglas de cancelación e inasistencia se definen en PS-021; en el MVP base solo se registran.
 
+### D-30 — Stack y arquitectura del MVP base (aprueba P-09 y P-11)
+
+- **Fecha:** 2026-11-28
+- **Decisión:** se aprueban los ADR-01 a ADR-10 de [PS-050](PS-050-arquitectura-tecnica.md):
+  - **ADR-01:** monolito modular, con una aplicación ASP.NET Core y una base PostgreSQL (P-09).
+  - **ADR-02:** Razor Pages generadas en servidor, con htmx y Bootstrap, en lugar de Angular (P-11).
+  - **ADR-03:** .NET 10 LTS.
+  - **ADR-04:** EF Core + Npgsql, respuestas en `jsonb` con la versión del árbol y tabla de historial de estados.
+  - **ADR-05:** ASP.NET Core Identity con cookies; correo y contraseña con confirmación.
+  - **ADR-06:** servicio en segundo plano para los plazos.
+  - **ADR-07:** correo transaccional (Brevo o Resend) con dominio propio.
+  - **ADR-08:** fotos en almacenamiento de objetos; nunca identificaciones.
+  - **ADR-09:** **Azure** (App Service B1, PostgreSQL Flexible B1ms y Blob Storage, región Mexico Central), unos $580–690 MXN al mes, por confirmar antes de contratar.
+  - **ADR-10:** solución nueva en `src/` y `tests/`; CI y despliegue con GitHub Actions; el prototipo no se toca (D-21).
+- **Alternativas descartadas:** las de cada ADR en PS-050. En hosting: Render o Railway (más barato, menos directo para .NET) y VPS (el fundador tendría que operar respaldos, parches y seguridad, D-14).
+- **PENDIENTE:** nombre de dominio.
+
+### D-31 — Calendario de construcción y periodo de prueba (resuelve el pendiente de D-27)
+
+- **Fecha:** 2026-11-28
+- **Decisión:**
+
+  | Fase | Fechas | Notas |
+  |---|---|---|
+  | B. Construcción | 2026-12-07 a 2027-03-14 (14 semanas) | Extremo alto de la estimación de PS-050 §3 (11–14 semanas), por las fiestas de diciembre |
+  | C. Periodo de prueba | 2027-03-15 a 2027-05-09 (8 semanas) | Duración provisional; se confirma en PS-011 |
+  | D. Puerta | 2027-05-10 a 2027-05-16 | PS-010 §7.3 |
+
+- **Condiciones para abrir la fase C el 2027-03-15:** aviso de privacidad y términos vigentes (E-05) y al menos 3 prestadores verificados por especialidad abierta (D-16, D-19).
+- **Si la construcción se atrasa:** primero se aplican los recortes de PS-020 §4; solo después se mueve la fecha, y el cambio se registra aquí.
+- **Implicaciones:** el periodo de prueba cae al inicio de la temporada de calor en Culiacán, así que se espera más demanda de aire acondicionado que en el calendario anterior.
+
 ---
 
 ## 4. Propuestas
@@ -334,9 +368,9 @@ Se tomaron en el *Prompt maestro de contexto v1.0* y se migraron desde el análi
 | P-06 | Confirmación con plazo; estado "cerrado sin confirmar" | **Aprobada** → D-28 |
 | P-07 | Describir el problema y ver candidatos antes de registrarse | **Aprobada** → D-28 |
 | P-08 | Recomendación inicial por reglas explicables, con cuota de exposición para prestadores nuevos | **Aprobada** → D-28 (rotación simple; la cuota de exposición se revisa con datos) |
-| P-09 | Evaluar un monolito modular como arquitectura inicial | Pendiente; se decide en PS-050 después del piloto |
+| P-09 | Evaluar un monolito modular como arquitectura inicial | **Aprobada** → D-30 (ADR-01) |
 | P-10 | Tratar el código existente (`backend/`, `frontend/`, `database/`) como prototipo congelado: no se le agregan funciones y el modelo de dominio del MVP se rediseña desde PS-020/PS-021 | **Aprobada** → D-21 |
-| P-11 | Para el MVP, evaluar .NET con páginas generadas en servidor (Razor Pages o Blazor) en lugar de Angular, por D-14 | Pendiente; insumo para P-09 y PS-050 |
+| P-11 | Para el MVP, evaluar .NET con páginas generadas en servidor (Razor Pages o Blazor) en lugar de Angular, por D-14 | **Aprobada** → D-30 (ADR-02: Razor Pages) |
 | P-12 | Regla con pocos candidatos: si hay 2 se presentan los 2, diciendo que son los disponibles; si hay 1 se presenta y se ofrece esperar a un segundo candidato hasta 48 h; si hay 0 se informa con honestidad, se ofrece avisar cuando haya uno y nunca se rellena con prestadores no verificados ni de otra especialidad. Durante el piloto se presentan 2–3 candidatos, no 3–5, por la oferta disponible | **Aprobada** → D-24 |
 
 ### Contexto de P-10

@@ -54,7 +54,7 @@
 ### R-04 — Construir demasiado pronto
 - ~~Piloto manual primero y sin código de producción antes de la semana 13 (D-15).~~ Reemplazado por D-27: se construye primero un MVP base.
 - Mantener el MVP acotado a PS-010 §6.2 y a lo que fije PS-020. Ninguna función nueva antes de la puerta (D-25).
-- Fecha objetivo para el periodo de prueba, fijada en cuanto estén PS-020 y PS-050, y revisada si se recorre.
+- Fecha objetivo para el periodo de prueba: 2027-03-15 (D-31). Si la construcción se atrasa, primero se recorta (PS-020 §4) y solo después se mueve la fecha.
 - Reclutar prestadores en paralelo a la construcción, para no terminar el MVP sin oferta (R-02).
 - Documentación mínima suficiente por fase.
 

@@ -171,7 +171,7 @@ Umbrales aprobados en D-25. Hay **6 métricas críticas** para la puerta.
 
 ### 7.3 Puerta al cierre del periodo de prueba (E-09)
 
-Se aplica al terminar el periodo de prueba con el MVP base (D-27); la fecha se fija cuando estén PS-020 y PS-050. Las 6 críticas son H-01, H-02, H-04, H-06, H-07 y H-08 (D-25). La decisión se registra en PS-001 con su justificación.
+Se aplica al terminar el periodo de prueba con el MVP base (D-27): semana del 2027-05-10 al 2027-05-16 (D-31). Las 6 críticas son H-01, H-02, H-04, H-06, H-07 y H-08 (D-25). La decisión se registra en PS-001 con su justificación.
 
 | Resultado | Condición propuesta | Qué sigue |
 |---|---|---|
@@ -182,7 +182,7 @@ Se aplica al terminar el periodo de prueba con el MVP base (D-27); la fecha se f
 ## 8. Preguntas pendientes
 
 - PENDIENTE (D-16): los 2 o 3 sectores de Culiacán en los que se concentra la difusión. Se resuelve en PS-011.
-- PENDIENTE (D-27): duración del periodo de prueba y volumen esperado (antes, 20–40 contrataciones en 8 semanas). Se fija en PS-011.
+- PENDIENTE (D-31): el periodo de prueba es provisionalmente del 2027-03-15 al 2027-05-09 (8 semanas). La duración y el volumen esperado (antes, 20–40 contrataciones) se confirman en PS-011.
 - PENDIENTE: cómo se registrará el portafolio declarado en el piloto (fotos por WhatsApp, carpeta compartida…). Opción a evaluar: fotos de antes y después de cada trabajo (D-23). Se define en PS-011.
 - PENDIENTE (insumo de PS-011, D-23): agregar a las guías de entrevista el perfil del cliente (edad, tipo de hogar, uso de tecnología) y, para prestadores, cómo consiguen clientes hoy y qué les duele de eso.
 - PENDIENTE (insumo de PS-040, D-23): insignias derivadas de datos separados (años de experiencia, trabajos confirmados), nunca como sello único (D-07).

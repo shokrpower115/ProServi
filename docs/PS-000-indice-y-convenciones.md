@@ -36,12 +36,12 @@
 | ID | Documento | Estado | Depende de |
 |---|---|---|---|
 | PS-000 | [Índice maestro y convenciones](PS-000-indice-y-convenciones.md) | Aprobado 1.0 | — |
-| PS-001 | [Registro de decisiones](PS-001-registro-decisiones.md) | Aprobado 1.3 | — |
+| PS-001 | [Registro de decisiones](PS-001-registro-decisiones.md) | Aprobado 1.4 | — |
 | PS-002 | [Registro de hipótesis y experimentos](PS-002-registro-hipotesis.md) | Aprobado 1.1 | — |
 | PS-003 | [Registro de riesgos](PS-003-registro-riesgos.md) | Aprobado 1.1 | — |
 | PS-010 | [Definición de producto](PS-010-definicion-producto.md) | Aprobado 1.1 | PS-001, PS-002 |
 | PS-020 | [Especificación funcional del MVP base](PS-020-especificacion-funcional.md) | Aprobado 1.0 | PS-010 |
-| PS-050 | Arquitectura técnica y stack (ADR; P-09, P-11) | **Siguiente** (fase A, D-27) | PS-020 |
+| PS-050 | [Arquitectura técnica y stack (ADR; P-09, P-11)](PS-050-arquitectura-tecnica.md) | Aprobado 1.0 | PS-020 |
 | PS-021 | Reglas de negocio | Pendiente (fase A, lo mínimo) | PS-020 |
 | PS-022 | Requisitos no funcionales, seguridad y privacidad | Pendiente (fase A, lo mínimo) | PS-020, PS-060 |
 | PS-040 | UX/UI y sistema de diseño | Pendiente (fase B) | PS-020 |
@@ -64,14 +64,14 @@
 
 ## 4. Plan vigente (D-27)
 
-Primero se construye un MVP base, funcional pero no perfecto. Sobre él se hace el periodo de prueba con usuarios reales y la puerta de seguir, ajustar o pivotar (D-25). Las fechas se fijan al terminar la fase A (PENDIENTE de D-27). El plan anterior (D-15, D-26) queda reemplazado.
+Primero se construye un MVP base, funcional pero no perfecto. Sobre él se hace el periodo de prueba con usuarios reales y la puerta de seguir, ajustar o pivotar (D-25). Fechas en D-31. El plan anterior (D-15, D-26) queda reemplazado.
 
 | Fase | Actividad | Documentos |
 |---|---|---|
-| A. Definición | Alcance del MVP base (recortando PS-010 §6.2 si hace falta), reglas mínimas, stack y arquitectura, estimación de calendario | PS-020, PS-021, PS-022, PS-050 |
-| B. Construcción | MVP base. **En paralelo:** aviso de privacidad y términos, reclutamiento de prestadores, árbol de preguntas con el asesor experto | PS-040, PS-060 |
-| C. Periodo de prueba | El flujo de PS-010 §5 con clientes y prestadores reales, sin comisión (D-18). Cada incidencia se registra como escenario | PS-011 |
-| D. Puerta | Revisión de las 6 métricas críticas: seguir, ajustar o pivotar (PS-010 §7.3) | PS-001 |
+| A. Definición (hasta 2026-12-06) | Alcance del MVP base (recortando PS-010 §6.2 si hace falta), reglas mínimas, stack y arquitectura, estimación de calendario | PS-020, PS-021, PS-022, PS-050 |
+| B. Construcción (2026-12-07 a 2027-03-14) | MVP base. **En paralelo:** aviso de privacidad y términos, reclutamiento de prestadores, árbol de preguntas con el asesor experto | PS-040, PS-060 |
+| C. Periodo de prueba (2027-03-15 a 2027-05-09) | El flujo de PS-010 §5 con clientes y prestadores reales, sin comisión (D-18). Cada incidencia se registra como escenario | PS-011 |
+| D. Puerta (2027-05-10 a 2027-05-16) | Revisión de las 6 métricas críticas: seguir, ajustar o pivotar (PS-010 §7.3) | PS-001 |
 
 Condiciones para abrir la fase C: aviso de privacidad vigente (E-05) y al menos 3 prestadores verificados por especialidad abierta (D-16, D-19).
 
@@ -81,7 +81,8 @@ Condiciones para abrir la fase C: aviso de privacidad vigente (E-05) y al menos 
 - [x] E-02: PS-000 a PS-003 aprobados (1.0)
 - [x] E-03: PS-010 Definición de producto aprobada (1.0 el 2026-11-28; 1.1 por D-27)
 - [x] PS-020: especificación funcional del MVP base (1.0, D-28, D-29)
-- [ ] PS-050: stack y arquitectura (decidir P-09 y P-11)
+- [x] PS-050: stack y arquitectura (1.0, D-30)
+- [x] Calendario de las fases B a D (D-31)
 - [ ] E-04: PS-011 Plan de validación con el MVP (antes del periodo de prueba)
 - [ ] Cambiar la contraseña de PostgreSQL expuesta en el historial de Git (R-15)
 - [ ] Reclutar 2 plomeros y 1 electricista (R-02)
