@@ -36,11 +36,11 @@
 | ID | Documento | Estado | Depende de |
 |---|---|---|---|
 | PS-000 | [Índice maestro y convenciones](PS-000-indice-y-convenciones.md) | Aprobado 1.0 | — |
-| PS-001 | [Registro de decisiones](PS-001-registro-decisiones.md) | Aprobado 1.2 | — |
+| PS-001 | [Registro de decisiones](PS-001-registro-decisiones.md) | Aprobado 1.3 | — |
 | PS-002 | [Registro de hipótesis y experimentos](PS-002-registro-hipotesis.md) | Aprobado 1.1 | — |
 | PS-003 | [Registro de riesgos](PS-003-registro-riesgos.md) | Aprobado 1.1 | — |
 | PS-010 | [Definición de producto](PS-010-definicion-producto.md) | Aprobado 1.1 | PS-001, PS-002 |
-| PS-020 | Especificación funcional del MVP base | **Siguiente** (fase A, D-27) | PS-010 |
+| PS-020 | [Especificación funcional del MVP base](PS-020-especificacion-funcional.md) | Aprobado 1.0 | PS-010 |
 | PS-050 | Arquitectura técnica y stack (ADR; P-09, P-11) | **Siguiente** (fase A, D-27) | PS-020 |
 | PS-021 | Reglas de negocio | Pendiente (fase A, lo mínimo) | PS-020 |
 | PS-022 | Requisitos no funcionales, seguridad y privacidad | Pendiente (fase A, lo mínimo) | PS-020, PS-060 |
@@ -80,7 +80,7 @@ Condiciones para abrir la fase C: aviso de privacidad vigente (E-05) y al menos 
 - [x] E-01: decisiones 1 a 6 de la sección 8 respondidas (D-14 a D-20)
 - [x] E-02: PS-000 a PS-003 aprobados (1.0)
 - [x] E-03: PS-010 Definición de producto aprobada (1.0 el 2026-11-28; 1.1 por D-27)
-- [ ] PS-020: especificación funcional del MVP base
+- [x] PS-020: especificación funcional del MVP base (1.0, D-28, D-29)
 - [ ] PS-050: stack y arquitectura (decidir P-09 y P-11)
 - [ ] E-04: PS-011 Plan de validación con el MVP (antes del periodo de prueba)
 - [ ] Cambiar la contraseña de PostgreSQL expuesta en el historial de Git (R-15)

@@ -11,5 +11,7 @@ El registro completo y único vive en [PS-001](PS-001-registro-decisiones.md) (D
 | 2026-11-28 | [D-25](PS-001-registro-decisiones.md#d-25--criterios-de-éxito-del-piloto-y-puerta-de-la-semana-13): criterios de éxito y puerta de la semana 13, con H-06 como sexta crítica | Umbrales medibles a mano y sin ambigüedad |
 | 2026-11-28 | [D-26](PS-001-registro-decisiones.md#d-26--recalibración-del-calendario-del-plan-ajusta-fechas-de-d-15): semana 1 = 2026-11-30; puerta en la semana del 2027-02-22 | El calendario se había recorrido unas 7 semanas |
 | 2026-11-28 | [D-27](PS-001-registro-decisiones.md#d-27--construir-primero-un-mvp-base-y-validar-sobre-él-reemplaza-d-15-y-d-26): construir primero un MVP base y validar sobre él; reemplaza D-15 y D-26 | Las fechas de diciembre complican conseguir participantes para un piloto manual |
+| 2026-11-28 | [D-28](PS-001-registro-decisiones.md#d-28--se-aprueban-p-04-a-p-08-para-el-mvp-base): se aprueban P-04 a P-08 (diagnóstico, doble ciego, confirmación en 7 días, candidatos antes de cuenta, rotación) | El MVP base las implementa; construirlas equivale a aprobarlas |
+| 2026-11-28 | [D-29](PS-001-registro-decisiones.md#d-29--alcance-y-reglas-del-mvp-base-ps-020-10): alcance y reglas del MVP base (PS-020 1.0) | Base para decidir el stack en PS-050 |
 
 Decisiones anteriores (D-01 a D-21): ver el [resumen de PS-001](PS-001-registro-decisiones.md#1-resumen).

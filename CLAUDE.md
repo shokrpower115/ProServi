@@ -11,7 +11,7 @@ Plataforma que ayuda a hogares de **Culiacán, Sinaloa** (D-03) a resolver un pr
 
 ## Estado actual
 - **Fase A: definición del MVP base** (D-27). Plan: construir primero un MVP base funcional pero no perfecto, luego hacer un periodo de prueba con usuarios reales sobre él, y después la puerta de seguir, ajustar o pivotar (D-25). Fases en PS-000 §4. Las fechas se fijan al terminar la fase A.
-- PS-010 (definición de producto) está aprobado 1.1. Lo siguiente es PS-020 (alcance del MVP base) y PS-050 (stack).
+- PS-010 (definición de producto) está aprobado 1.1 y PS-020 (especificación funcional del MVP base) está aprobado 1.0. Lo siguiente es PS-050 (stack y arquitectura).
 - `backend/`, `frontend/` y `database/` son un **prototipo congelado** (D-21): no se les agregan funciones. El MVP se diseña desde cero.
 - Recursos: fundador único, 10–20 h por semana, $500–2,000 MXN al mes. Domina C#/.NET y SQL/PostgreSQL; no domina Angular ni despliegue (D-14). Dimensionar todo para eso.
 

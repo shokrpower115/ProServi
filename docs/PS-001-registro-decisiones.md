@@ -2,7 +2,7 @@
 
 | Campo | Valor |
 |---|---|
-| Estado | Aprobado 1.2 (D-22 a D-27) |
+| Estado | Aprobado 1.3 (D-22 a D-29) |
 | Fecha | 2026-11-28 |
 | Responsable | Moisés Barraza (fundador) |
 | Depende de | — |
@@ -46,6 +46,8 @@
 | D-25 | Criterios de éxito del piloto y puerta de la semana 13 | 2026-11-28 | Vigente |
 | D-26 | Recalibración del calendario: semana 1 = 2026-11-30 | 2026-11-28 | Reemplazada por D-27 |
 | D-27 | Construir primero un MVP base y validar sobre él (reemplaza D-15 y D-26) | 2026-11-28 | Vigente |
+| D-28 | Se aprueban P-04 a P-08 para el MVP base | 2026-11-28 | Vigente |
+| D-29 | Alcance y reglas del MVP base (PS-020 1.0) | 2026-11-28 | Vigente |
 
 ---
 
@@ -294,6 +296,30 @@ Se tomaron en el *Prompt maestro de contexto v1.0* y se migraron desde el análi
   - Con software propio, H-02 puede volver a medirse como formularios iniciados frente a completados. Se precisa en PS-011.
 - **PENDIENTE:** el calendario estimado de construcción y la fecha del periodo de prueba se definen cuando estén el alcance (PS-020) y el stack (PS-050).
 
+### D-28 — Se aprueban P-04 a P-08 para el MVP base
+
+- **Fecha:** 2026-11-28
+- **Contexto:** el MVP base (PS-020) implementa en software estas propuestas, así que construirlas equivale a aprobarlas.
+- **Decisión:**
+  - **P-04:** la visita de diagnóstico es un **tipo de acuerdo** (precio acordado o visita de diagnóstico), sin flujo aparte.
+  - **P-05:** evaluación bilateral de **doble ciego**. Ninguna evaluación se ve hasta que ambos califican o pasan 7 días.
+  - **P-06:** el cliente confirma en **7 días**; si no, la solicitud queda "cerrada sin confirmar", visible pero sin sumar al historial verificado.
+  - **P-07:** el cliente llena el formulario y ve cuántos candidatos hay **antes** de crear cuenta; la cuenta se pide al enviar la solicitud.
+  - **P-08:** el orden de los candidatos sigue una **rotación simple** (primero el que tiene menos solicitudes recibidas recientemente). El familiar experto nunca va primero por defecto (D-17). La cuota de exposición para prestadores nuevos se revisa con datos del periodo de prueba.
+- **Motivo:** P-06 sostiene la métrica crítica H-06 (D-25), P-05 protege contra represalias (R-08) y el resto mantiene el flujo de PS-010 §5 con el menor costo de construcción.
+
+### D-29 — Alcance y reglas del MVP base (PS-020 1.0)
+
+- **Fecha:** 2026-11-28
+- **Decisión:**
+  - Se aprueba el **recorte de PS-020 §4** para la primera versión, incluidas las alternativas de recorte si el calendario lo exige.
+  - **Plazo de respuesta del prestador:** 24 h. Si rechaza o no responde, el cliente vuelve a ver sus candidatos.
+  - **Evaluación del prestador sobre el cliente:** la ven el administrador y los prestadores que reciben una solicitud de ese cliente. No es pública.
+  - **Alta de prestadores:** solo por invitación del administrador, porque la verificación de D-19 es en persona o por videollamada.
+  - **Solicitudes abiertas:** el cliente puede tener **una por especialidad** a la vez.
+  - Además, como quedó en PS-020: árbol de preguntas como configuración editable, perfil del prestador visible solo dentro de la presentación de candidatos y notificaciones solo por correo, con el contacto directo por WhatsApp mediante enlace `wa.me`.
+- **Implicaciones:** PS-050 diseña el stack y el modelo de datos sobre esta especificación. Las reglas de cancelación e inasistencia se definen en PS-021; en el MVP base solo se registran.
+
 ---
 
 ## 4. Propuestas
@@ -303,11 +329,11 @@ Se tomaron en el *Prompt maestro de contexto v1.0* y se migraron desde el análi
 | P-01 | Validar con intermediación manual antes de programar | **Aprobada** → D-15 |
 | P-02 | Lanzar con 2 o 3 especialidades y una zona acotada | **Aprobada con ajuste** → D-16 (3 especialidades; servicio en toda la ciudad con difusión acotada) |
 | P-03 | No cobrar comisión durante la validación; medir disposición a pagar | **Aprobada** → D-18 |
-| P-04 | La "visita de diagnóstico" como paso formal del flujo | Pendiente; se evaluará con evidencia del piloto (E12) |
-| P-05 | Evaluaciones bilaterales de doble ciego | Pendiente |
-| P-06 | Confirmación con plazo; estado "cerrado sin confirmar" | Pendiente; se probará en el piloto (H-06, E4) |
-| P-07 | Describir el problema y ver candidatos antes de registrarse | Pendiente; aplica al MVP |
-| P-08 | Recomendación inicial por reglas explicables, con cuota de exposición para prestadores nuevos | Pendiente; se observará en el piloto (E2) |
+| P-04 | La "visita de diagnóstico" como paso formal del flujo | **Aprobada** → D-28 (como tipo de acuerdo) |
+| P-05 | Evaluaciones bilaterales de doble ciego | **Aprobada** → D-28 |
+| P-06 | Confirmación con plazo; estado "cerrado sin confirmar" | **Aprobada** → D-28 |
+| P-07 | Describir el problema y ver candidatos antes de registrarse | **Aprobada** → D-28 |
+| P-08 | Recomendación inicial por reglas explicables, con cuota de exposición para prestadores nuevos | **Aprobada** → D-28 (rotación simple; la cuota de exposición se revisa con datos) |
 | P-09 | Evaluar un monolito modular como arquitectura inicial | Pendiente; se decide en PS-050 después del piloto |
 | P-10 | Tratar el código existente (`backend/`, `frontend/`, `database/`) como prototipo congelado: no se le agregan funciones y el modelo de dominio del MVP se rediseña desde PS-020/PS-021 | **Aprobada** → D-21 |
 | P-11 | Para el MVP, evaluar .NET con páginas generadas en servidor (Razor Pages o Blazor) en lugar de Angular, por D-14 | Pendiente; insumo para P-09 y PS-050 |
