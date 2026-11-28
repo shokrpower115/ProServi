@@ -40,6 +40,7 @@
 | D-19 | Verificación mínima del prestador: "identidad comprobada" | 2026-10-09 | Vigente |
 | D-20 | Documentación en Markdown en `docs/` con convención `PS-NNN` | 2026-10-09 | Vigente |
 | D-21 | El código existente es un prototipo congelado | 2026-10-09 | Vigente |
+| D-22 | PS-001 sigue siendo el registro único; `decisiones.md` solo enlaza | 2026-11-28 | Vigente |
 
 ---
 
@@ -184,6 +185,16 @@ Se tomaron en el *Prompt maestro de contexto v1.0* y se migraron desde el análi
 - **Qué sí se permite:** mantener el prototipo compilando y aplicar correcciones de seguridad.
 - **Qué se puede rescatar más adelante:** la configuración de .NET + PostgreSQL + JWT/BCrypt, si el stack se confirma en PS-050 (P-09, P-11).
 - **Contexto:** ver la sección "Contexto de P-10".
+
+### D-22 — Registro de decisiones tras el kit `proservi.zip` (complementa D-20)
+
+- **Fecha:** 2026-11-28
+- **Contexto:** se extrajo un kit inicial (`_archivo/proservi.zip`) con `CLAUDE.md`, `README.md` y `docs/01-vision.md` a `05-confianza.md`, `decisiones.md` y `pendientes.md`. Su `CLAUDE.md` pedía registrar las decisiones en `docs/decisiones.md`, lo que chocaba con D-20.
+- **Decisión:**
+  - Las decisiones se siguen registrando completas **solo en PS-001**.
+  - `docs/decisiones.md` lleva una línea por decisión con enlace a su entrada en PS-001, sin repetir el contenido.
+- **Alternativa descartada:** usar `decisiones.md` como registro principal, que duplicaría o fragmentaría el historial D-01 a D-21.
+- **PENDIENTE:** un análisis posterior para conciliar los documentos `01`–`05` del kit con la estructura `PS-NNN`.
 
 ---
 
