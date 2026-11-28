@@ -41,6 +41,7 @@
 | D-20 | Documentación en Markdown en `docs/` con convención `PS-NNN` | 2026-10-09 | Vigente |
 | D-21 | El código existente es un prototipo congelado | 2026-10-09 | Vigente |
 | D-22 | PS-001 sigue siendo el registro único; `decisiones.md` solo enlaza | 2026-11-28 | Vigente |
+| D-23 | Se archiva el kit inicial (01–05) y `CLAUDE.md` pasa a ser la puerta de entrada | 2026-11-28 | Vigente |
 
 ---
 
@@ -194,7 +195,29 @@ Se tomaron en el *Prompt maestro de contexto v1.0* y se migraron desde el análi
   - Las decisiones se siguen registrando completas **solo en PS-001**.
   - `docs/decisiones.md` lleva una línea por decisión con enlace a su entrada en PS-001, sin repetir el contenido.
 - **Alternativa descartada:** usar `decisiones.md` como registro principal, que duplicaría o fragmentaría el historial D-01 a D-21.
-- **PENDIENTE:** un análisis posterior para conciliar los documentos `01`–`05` del kit con la estructura `PS-NNN`.
+- ~~**PENDIENTE:** un análisis posterior para conciliar los documentos `01`–`05` del kit con la estructura `PS-NNN`.~~ Resuelto por D-23.
+
+### D-23 — Archivo del kit inicial y `CLAUDE.md` como puerta de entrada (resuelve el pendiente de D-22)
+
+- **Fecha:** 2026-11-28
+- **Contexto:** el análisis de conciliación encontró que `01-vision.md` a `05-confianza.md` estaban casi vacíos, ya cubiertos por PS-010 y los registros vivos, y que contradecían tres decisiones vigentes:
+  - "búsqueda por categoría" (contra D-04);
+  - "pagos dentro de la plataforma" como siguiente paso (contra D-18 y PS-010 §6.2);
+  - "mecanismo de garantía" (contra D-09).
+
+  Además, `CLAUDE.md` describía una fase que ya no es la actual ("definición inicial").
+- **Decisión:**
+  - Los cinco documentos se mueven a `docs/archivo/2026-11-kit-inicial/` como **histórico no vigente**, igual que el prototipo (D-20).
+  - Lo que aportaban de nuevo se traslada a su lugar:
+    - preguntas de perfil del cliente (edad, tipo de hogar, uso de tecnología) y del prestador (cómo consigue clientes hoy y qué le duele de eso) → insumo de las guías de entrevista de PS-011;
+    - fotos de antes y después como forma de registrar el portafolio → insumo de PS-011 (pendiente de PS-010 §8);
+    - agenda y disponibilidad → candidata posterior al MVP (PS-010 §6.2);
+    - insignias derivadas de datos separados (años de experiencia, trabajos confirmados), nunca un sello único (D-07) → insumo de PS-040.
+  - `CLAUDE.md` se reescribe como puerta de entrada: estado real del proyecto, orden de lectura (PS-000 y la última bitácora) y reglas de trabajo (D-20, D-22).
+  - `decisiones.md` y `pendientes.md` se conservan.
+- **Alternativas descartadas:**
+  - Convertirlos en resúmenes con enlaces a los PS: cinco archivos más que mantener sincronizados con 10–20 h por semana (D-14).
+  - Dejarlos con un aviso de "no vigente": las contradicciones seguirían a la vista de cada sesión nueva.
 
 ---
 

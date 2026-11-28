@@ -133,6 +133,9 @@ El MVP **solo se construye si la puerta de la semana 13 lo aprueba** (§7.3). Su
 - ❌ Emergencias (D-08)
 - ❌ Ciudades distintas de Culiacán (D-03)
 
+**Candidatas posteriores al MVP** (sin compromiso; se evalúan con evidencia del piloto):
+- Agenda y disponibilidad del prestador (D-23).
+
 La arquitectura y el stack del MVP se deciden en PS-050 (P-09, P-11). El prototipo existente no es la base del MVP (D-21).
 
 ## 7. Criterios de éxito del piloto
@@ -177,5 +180,7 @@ La decisión se registra en PS-001 con su justificación.
 - PENDIENTE (D-16): los 2 o 3 sectores de Culiacán en los que se concentra la difusión.
 - PENDIENTE: confirmar los umbrales de §7.2 y la regla de la puerta de §7.3. Se fijan en PS-011.
 - PENDIENTE: la regla para cuando hay 0, 1 o 2 candidatos (P-12; ver PS-001).
-- PENDIENTE: cómo se registrará el portafolio declarado en el piloto (fotos por WhatsApp, carpeta compartida…). Se define en PS-011.
+- PENDIENTE: cómo se registrará el portafolio declarado en el piloto (fotos por WhatsApp, carpeta compartida…). Opción a evaluar: fotos de antes y después de cada trabajo (D-23). Se define en PS-011.
+- PENDIENTE (insumo de PS-011, D-23): agregar a las guías de entrevista el perfil del cliente (edad, tipo de hogar, uso de tecnología) y, para prestadores, cómo consiguen clientes hoy y qué les duele de eso.
+- PENDIENTE (insumo de PS-040, D-23): insignias derivadas de datos separados (años de experiencia, trabajos confirmados), nunca como sello único (D-07).
 - PENDIENTE: las preguntas abiertas de §6.4 del prompt maestro (cancelaciones, inasistencias, cambios de alcance, multiespecialidad). Se responden con escenarios del piloto.

@@ -1,25 +1,33 @@
 # ProServi — Instrucciones para Claude
 
-Este archivo lo lee Claude Code automáticamente al abrir esta carpeta. Es la "memoria" del proyecto: aquí vive el contexto que Claude debe conocer en cada sesión.
+Este archivo lo lee Claude Code automáticamente al abrir esta carpeta. Es la puerta de entrada al proyecto (D-23); el contenido vigente vive en los documentos `docs/PS-NNN`.
 
 ## Qué es ProServi
-Plataforma que conecta a personas que necesitan resolver un problema con prestadores de servicios pertinentes y confiables. Ayuda a elegir con mayor seguridad mediante perfiles, experiencia e historial de trabajos reales.
+Plataforma que ayuda a hogares de **Culiacán, Sinaloa** (D-03) a resolver un problema **no urgente** (D-08) de **plomería, electricidad residencial o aire acondicionado** (D-16) con un prestador confiable.
+- El cliente empieza por su problema, con opción "No sé" (D-04).
+- ProServi presenta pocos candidatos y **el cliente decide** (D-05).
+- La confianza se muestra por separado y con honestidad: identidad comprobada, credenciales, experiencia declarada e historial verificado (D-06, D-07, D-19).
+- No se prometen garantías (D-09).
+
+## Estado actual
+- **Etapa 0: validación manual.** Plan de unas 13 semanas hasta enero de 2027, aproximadamente (D-15). **Sin código de producción antes de la semana 13.**
+- `backend/`, `frontend/` y `database/` son un **prototipo congelado** (D-21): no se les agregan funciones.
+- Recursos: fundador único, 10–20 h por semana, $500–2,000 MXN al mes. Domina C#/.NET y SQL/PostgreSQL; no domina Angular ni despliegue (D-14). Dimensionar todo para eso.
+
+## Al empezar una sesión, leer en este orden
+1. `docs/pendientes.md` — qué sigue.
+2. La bitácora más reciente en `docs/bitacora/`.
+3. `docs/PS-000-indice-y-convenciones.md` — inventario, convenciones y plan semanal.
+4. Lo que el tema requiera: `PS-001` (decisiones), `PS-002` (hipótesis), `PS-003` (riesgos), `PS-010` (definición de producto).
 
 ## Cómo trabajamos
 - Idioma: español.
 - Avanzamos poco a poco: cada sesión concreta una parte y la deja documentada.
-- Toda decisión se registra completa en `docs/PS-001-registro-decisiones.md` (registro único, D-20/D-22) y se agrega una línea con enlace en `docs/decisiones.md`.
-- Las preguntas abiertas y próximos pasos viven en `docs/pendientes.md`.
-- Al terminar una sesión, Claude actualiza los documentos afectados y este archivo si cambió algo del contexto general.
+- Documentos en Markdown con la convención `PS-NNN` de PS-000 (D-20). Etiquetas: DECISIÓN, HIPÓTESIS, PROPUESTA, PENDIENTE.
+- **Decisiones:** se registran completas solo en `docs/PS-001-registro-decisiones.md` y se agrega una línea con enlace en `docs/decisiones.md` (D-22). Una propuesta (`P-NN`) no es decisión hasta que el fundador la aprueba.
+- **Al cerrar cada sesión:** actualizar `docs/pendientes.md`, los documentos afectados y este archivo si cambió el contexto general. Para cortes largos, escribir una bitácora en `docs/bitacora/`.
+- No proponer funciones nuevas de producción antes de pasar la puerta de la semana 13 (PS-010 §7.3; riesgo R-04).
 
-## Estructura
-- `docs/01-vision.md` — problema, propuesta de valor, usuarios.
-- `docs/02-usuarios.md` — perfiles de cliente y prestador.
-- `docs/03-funcionalidades.md` — alcance del MVP y después.
-- `docs/04-modelo-negocio.md` — cómo gana dinero la plataforma.
-- `docs/05-confianza.md` — verificación, reseñas, historial (el diferenciador).
-- `docs/decisiones.md` — registro de decisiones.
-- `docs/pendientes.md` — preguntas abiertas y siguientes pasos.
-
-## Estado actual
-Fase: definición inicial. Solo está escrita la descripción general; el resto de documentos tienen la estructura y preguntas guía por responder.
+## Material no vigente
+- `docs/archivo/` — visión anterior (2026-03) y kit inicial (2026-11). Solo como referencia histórica.
+- `_archivo/proservi.zip` — kit inicial original.

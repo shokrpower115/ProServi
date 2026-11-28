@@ -58,6 +58,8 @@
 | `docs/fuentes/ProServi-Análisis de continuidad del proyecto.pdf` | Análisis de continuidad (2026-10-09), basado en el *Prompt maestro de contexto v1.0* | Documento base. Sus PROPUESTAS solo valen si se aprobaron en PS-001 |
 | `docs/bitacora/` | Cortes de sesión: el contexto para retomar el trabajo | Resumen; lo vigente está en los PS-NNN |
 | `docs/archivo/2026-03-prototipo/` | 16 documentos de la visión anterior (catálogo, escrow, disputas) | **No vigente.** Solo insumo histórico |
+| `docs/archivo/2026-11-kit-inicial/` | 5 documentos del kit inicial (`01-vision` a `05-confianza`); el zip original está en `_archivo/` | **No vigente** (D-23). Lo útil se trasladó a PS-010 §6.2 y §8 |
+| `CLAUDE.md`, `docs/decisiones.md`, `docs/pendientes.md` | Puerta de entrada para Claude Code, índice de decisiones con enlaces y pendientes de la siguiente sesión | Vigentes (D-22, D-23). No sustituyen a PS-001 ni a PS-000 |
 | `backend/`, `frontend/`, `database/` | Prototipo de código: login y registro (.NET 9 + Angular 21 + PostgreSQL) | **Congelado** (D-21). No se le agregan funciones |
 
 ## 4. Plan vigente (D-15)
