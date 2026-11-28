@@ -36,10 +36,10 @@
 | ID | Documento | Estado | Depende de |
 |---|---|---|---|
 | PS-000 | [Índice maestro y convenciones](PS-000-indice-y-convenciones.md) | Aprobado 1.0 | — |
-| PS-001 | [Registro de decisiones](PS-001-registro-decisiones.md) | Aprobado 1.0 | — |
-| PS-002 | [Registro de hipótesis y experimentos](PS-002-registro-hipotesis.md) | Aprobado 1.0 | — |
+| PS-001 | [Registro de decisiones](PS-001-registro-decisiones.md) | Aprobado 1.1 | — |
+| PS-002 | [Registro de hipótesis y experimentos](PS-002-registro-hipotesis.md) | Aprobado 1.1 | — |
 | PS-003 | [Registro de riesgos](PS-003-registro-riesgos.md) | Aprobado 1.0 | — |
-| PS-010 | [Definición de producto](PS-010-definicion-producto.md) | Borrador 0.9 | PS-001, PS-002 |
+| PS-010 | [Definición de producto](PS-010-definicion-producto.md) | Aprobado 1.0 | PS-001, PS-002 |
 | PS-011 | Plan de validación (entrevistas, piloto manual, embudo) | Pendiente | PS-010 |
 | PS-012 | Investigación de mercado local | Pendiente (requiere entrevistas) | PS-011 |
 | PS-020 | Especificación funcional | Pendiente (después del piloto) | PS-010, PS-012 |
@@ -62,22 +62,24 @@
 | `CLAUDE.md`, `docs/decisiones.md`, `docs/pendientes.md` | Puerta de entrada para Claude Code, índice de decisiones con enlaces y pendientes de la siguiente sesión | Vigentes (D-22, D-23). No sustituyen a PS-001 ni a PS-000 |
 | `backend/`, `frontend/`, `database/` | Prototipo de código: login y registro (.NET 9 + Angular 21 + PostgreSQL) | **Congelado** (D-21). No se le agregan funciones |
 
-## 4. Plan vigente (D-15)
+## 4. Plan vigente (D-15, fechas de D-26)
 
-Horizonte: unas 13 semanas, hasta enero de 2027 aproximadamente. Sin código de producción antes de la semana 13.
+Horizonte: 13 semanas, del 2026-11-30 al 2027-02-28. Sin código de producción antes de la semana 13.
 
-| Semanas | Actividad | Entregables del análisis |
-|---|---|---|
-| 1–2 | Decisiones, registros vivos, definición de producto y plan de validación | E-01 a E-04 |
-| 2–4 | Aviso de privacidad y términos mínimos; entrevistas (10–15 clientes, 8–10 prestadores); reclutamiento | E-05, E-06 |
-| 5–12 | Piloto manual (WhatsApp, formularios, hoja de cálculo). Cada caso real se registra como escenario | E-07 |
-| 13 | Revisión de hipótesis, decisión de seguir, ajustar o pivotar, y especificación del MVP | E-08 a E-10 |
+| Semanas | Fechas | Actividad | Entregables del análisis |
+|---|---|---|---|
+| 1–2 | 2026-11-30 a 2026-12-13 | Decisiones, registros vivos, definición de producto y plan de validación | E-01 a E-04 |
+| 2–4 | 2026-12-07 a 2026-12-27 | Aviso de privacidad y términos mínimos; entrevistas (10–15 clientes, 8–10 prestadores); reclutamiento | E-05, E-06 |
+| 5–12 | 2026-12-28 a 2027-02-21 | Piloto manual (WhatsApp, formularios, hoja de cálculo). Cada caso real se registra como escenario | E-07 |
+| 13 | 2027-02-22 a 2027-02-28 | Revisión de hipótesis, decisión de seguir, ajustar o pivotar, y especificación del MVP | E-08 a E-10 |
+
+Las semanas 4 y 5 coinciden con Navidad y Año Nuevo (PENDIENTE de D-26, se resuelve en PS-011).
 
 ## 5. Próximos pasos
 
 - [x] E-01: decisiones 1 a 6 de la sección 8 respondidas (D-14 a D-20)
 - [x] E-02: PS-000 a PS-003 aprobados (1.0)
-- [x] E-03: PS-010 Definición de producto v0.9 (pendiente de revisión)
+- [x] E-03: PS-010 Definición de producto aprobada 1.0 (2026-11-28; D-24, D-25, D-26)
 - [ ] E-04: PS-011 Plan de validación
 - [ ] Cambiar la contraseña de PostgreSQL expuesta en el historial de Git (R-15)
 - [ ] Reclutar 2 plomeros y 1 electricista (R-02)

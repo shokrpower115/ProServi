@@ -2,14 +2,14 @@
 
 | Campo | Valor |
 |---|---|
-| Estado | Borrador 0.9 |
-| Fecha | 2026-10-09 |
+| Estado | Aprobado 1.0 |
+| Fecha | 2026-11-28 |
 | Responsable | Moisés Barraza (fundador) |
-| Depende de | PS-001 (D-01 a D-21), PS-002 (H-01 a H-10) |
+| Depende de | PS-001 (D-01 a D-26), PS-002 (H-01 a H-10) |
 
 **Propósito:** definir qué es ProServi, para quién es, qué incluye el piloto manual y qué incluirá el MVP. También deja explícito lo que **no** se hace y cómo sabremos si el piloto funcionó.
 
-**Nota:** los umbrales de la sección 7 son PROPUESTA. Se ajustan y se fijan en PS-011 antes de iniciar el piloto.
+**Nota:** los umbrales y la puerta de la sección 7 están aprobados (D-25). PS-011 puede afinar los métodos de medición; cambiar un umbral requiere una nueva decisión.
 
 ---
 
@@ -55,7 +55,7 @@ El mismo flujo aplica al piloto (manual) y al MVP (en software). Cada paso dice 
 |---|---|---|---|
 | 1 | **El cliente describe su problema** | Formulario en línea con preguntas guiadas y opción "No sé", enlazado desde WhatsApp Business. Solo se pide **zona aproximada**, nunca la dirección exacta | H-02, R-09 |
 | 2 | **ProServi identifica la especialidad** | El fundador revisa y clasifica; los casos "No sé" se resuelven con el asesor experto si hace falta (D-17) | H-02 |
-| 3 | **ProServi presenta candidatos** | Mensaje de WhatsApp con 2–3 fichas de candidatos (formato en §5.1). Si hay menos de 3, se dice con honestidad (P-12) | H-03, D-05 |
+| 3 | **ProServi presenta candidatos** | Mensaje de WhatsApp con 2–3 fichas de candidatos (formato en §5.1). Si hay menos de 3, se dice con honestidad (D-24) | H-03, D-05 |
 | 4 | **El cliente elige** | El cliente responde con su elección. Se registra qué factores mencionó | H-03, E2 |
 | 5 | **El prestador acepta** | El fundador contacta al prestador. Si acepta, **hasta entonces** se le comparte la dirección exacta y el contacto (R-05) | H-04 |
 | 6 | **Acuerdo o diagnóstico** | Las partes acuerdan precio y fecha, o una visita de diagnóstico. Se registra cuál de las dos ocurrió y el precio acordado | E12, P-04 |
@@ -87,7 +87,7 @@ Reglas de la ficha:
 
 ## 6. Alcance
 
-### 6.1 Piloto manual (semanas 5–12)
+### 6.1 Piloto manual (semanas 5–12: 2026-12-28 a 2027-02-21, D-26)
 
 **Incluye:**
 - El flujo completo de la §5 con herramientas existentes: WhatsApp Business, formulario en línea y hoja de cálculo.
@@ -143,31 +143,31 @@ La arquitectura y el stack del MVP se deciden en PS-050 (P-09, P-11). El prototi
 ### 7.1 Reglas de medición
 
 - Toda métrica se calcula **con y sin** los trabajos del familiar experto (D-17). La que cuenta para la puerta es **sin** ellos.
-- Las métricas se evalúan **por especialidad** cuando aplica. Una demanda baja de aire acondicionado por temporada no cuenta como señal negativa (D-16).
+- Las métricas se evalúan **por especialidad** cuando aplica. El piloto cae de diciembre a febrero, temporada baja de aire acondicionado: una demanda baja en esa especialidad no cuenta como señal negativa (D-16, D-26).
 - Unas decenas de contrataciones no prueban el modelo financiero: H-05 se evalúa como señal, no como prueba.
 
 ### 7.2 Umbrales propuestos
 
-Todos los umbrales son PROPUESTA y se fijan en PS-011.
+Umbrales aprobados en D-25. Hay **6 métricas críticas** para la puerta.
 
 | Hipótesis | Métrica | Umbral propuesto | Crítica para la puerta |
 |---|---|---|---|
 | H-01 | % de clientes entrevistados que reportan dificultad real para encontrar un prestador confiable | ≥ 60% | Sí |
-| H-02 | % de formularios iniciados que se completan | ≥ 60% | Sí |
+| H-02 | % de personas que piden el enlace del formulario y lo envían completo | ≥ 60% | Sí |
 | H-02 | % de solicitudes clasificadas correctamente en la primera revisión | ≥ 80% | No |
 | H-03 | % de solicitudes con candidatos en las que el cliente elige a uno | ≥ 60% | No |
 | H-04 | % de prestadores invitados que aceptan entrar y pasan la verificación | ≥ 60% | Sí |
 | H-04 | Mediana del tiempo de respuesta del prestador a una solicitud | ≤ 24 h | No |
-| H-06 | % de trabajos terminados que el cliente confirma en 7 días o menos | ≥ 70% | No |
+| H-06 | % de trabajos terminados que el cliente confirma en 7 días o menos | ≥ 70% | Sí |
 | H-07 | Contrataciones completadas en el piloto (sin el familiar experto) | ≥ 20 | Sí |
 | H-07 | Prestadores activos por especialidad al abrir | ≥ 3 | No |
-| H-08 | % de clientes que hacen una segunda solicitud por ProServi o dicen que lo harían | ≥ 30% (de los cuales ≥ 10% con solicitud real) | Sí |
+| H-08 | % de clientes que declaran que volverían a usar ProServi, **y** clientes con una segunda solicitud real | ≥ 30% **y** ≥ 2 clientes | Sí |
 | H-05 | Prestadores que aceptan la oferta concreta de cobro o declaran un esquema aceptable | ≥ 30% | No (señal) |
 | R-10 | Mediana del tiempo operativo del fundador por contratación | Registrar; meta orientativa ≤ 60 min | No |
 
 ### 7.3 Puerta de la semana 13 (E-09)
 
-La decisión se registra en PS-001 con su justificación.
+Semana del 2027-02-22 al 2027-02-28 (D-26). Las 6 críticas son H-01, H-02, H-04, H-06, H-07 y H-08 (D-25). La decisión se registra en PS-001 con su justificación.
 
 | Resultado | Condición propuesta | Qué sigue |
 |---|---|---|
@@ -177,9 +177,8 @@ La decisión se registra en PS-001 con su justificación.
 
 ## 8. Preguntas pendientes
 
-- PENDIENTE (D-16): los 2 o 3 sectores de Culiacán en los que se concentra la difusión.
-- PENDIENTE: confirmar los umbrales de §7.2 y la regla de la puerta de §7.3. Se fijan en PS-011.
-- PENDIENTE: la regla para cuando hay 0, 1 o 2 candidatos (P-12; ver PS-001).
+- PENDIENTE (D-16): los 2 o 3 sectores de Culiacán en los que se concentra la difusión. Se resuelve en PS-011.
+- PENDIENTE (D-26): cómo manejar Navidad y Año Nuevo en las semanas 4 y 5 (¿adelantar entrevistas?, ¿arranque suave del piloto en la semana 6?). Se resuelve en PS-011.
 - PENDIENTE: cómo se registrará el portafolio declarado en el piloto (fotos por WhatsApp, carpeta compartida…). Opción a evaluar: fotos de antes y después de cada trabajo (D-23). Se define en PS-011.
 - PENDIENTE (insumo de PS-011, D-23): agregar a las guías de entrevista el perfil del cliente (edad, tipo de hogar, uso de tecnología) y, para prestadores, cómo consiguen clientes hoy y qué les duele de eso.
 - PENDIENTE (insumo de PS-040, D-23): insignias derivadas de datos separados (años de experiencia, trabajos confirmados), nunca como sello único (D-07).

@@ -2,8 +2,8 @@
 
 | Campo | Valor |
 |---|---|
-| Estado | Aprobado 1.0 |
-| Fecha | 2026-10-09 |
+| Estado | Aprobado 1.1 (D-22 a D-26) |
+| Fecha | 2026-11-28 |
 | Responsable | Moisés Barraza (fundador) |
 | Depende de | — |
 
@@ -33,7 +33,7 @@
 | D-12 | Dirección visual: base gris; azul y verde para acciones | Prompt maestro v1.0 | Vigente (preliminar) |
 | D-13 | Evaluación bilateral cliente ↔ prestador | Prompt maestro v1.0 | Vigente |
 | D-14 | Recursos del proyecto: fundador único, 10–20 h/semana, $500–2,000 MXN/mes | 2026-10-09 | Vigente |
-| D-15 | Validar con piloto manual antes de construir; horizonte de unas 13 semanas | 2026-10-09 | Vigente |
+| D-15 | Validar con piloto manual antes de construir; horizonte de unas 13 semanas | 2026-10-09 | Vigente (fechas ajustadas por D-26) |
 | D-16 | Especialidades: plomería, electricidad residencial y aire acondicionado; servicio en toda la ciudad | 2026-10-09 | Vigente |
 | D-17 | Papel del familiar experto: asesor y prestador con reglas | 2026-10-09 | Vigente |
 | D-18 | Sin comisión durante el piloto; se mide la disposición a pagar | 2026-10-09 | Vigente |
@@ -42,6 +42,9 @@
 | D-21 | El código existente es un prototipo congelado | 2026-10-09 | Vigente |
 | D-22 | PS-001 sigue siendo el registro único; `decisiones.md` solo enlaza | 2026-11-28 | Vigente |
 | D-23 | Se archiva el kit inicial (01–05) y `CLAUDE.md` pasa a ser la puerta de entrada | 2026-11-28 | Vigente |
+| D-24 | Regla con pocos candidatos (aprueba P-12) | 2026-11-28 | Vigente |
+| D-25 | Criterios de éxito del piloto y puerta de la semana 13 | 2026-11-28 | Vigente |
+| D-26 | Recalibración del calendario: semana 1 = 2026-11-30 | 2026-11-28 | Vigente |
 
 ---
 
@@ -93,6 +96,7 @@ Se tomaron en el *Prompt maestro de contexto v1.0* y se migraron desde el análi
 - **Alternativas descartadas:**
   - Planear primero 4–6 semanas y luego hacer el piloto: el piloto queda más corto y los escenarios se planean imaginados en vez de observados.
   - Programar el MVP directamente: más lento y más caro si las hipótesis fallan (R-04).
+- **Nota (2026-11-28):** las fechas se recalibraron en D-26; la decisión y la duración no cambian.
 - **Implicaciones:** el plan semanal está en PS-000 §4. Las preguntas abiertas de §6.4 (cotización, cancelaciones, inasistencias…) se responden con evidencia del piloto.
 
 ### D-16 — Especialidades y zona iniciales (resuelve E11; ajusta P-02)
@@ -219,6 +223,48 @@ Se tomaron en el *Prompt maestro de contexto v1.0* y se migraron desde el análi
   - Convertirlos en resúmenes con enlaces a los PS: cinco archivos más que mantener sincronizados con 10–20 h por semana (D-14).
   - Dejarlos con un aviso de "no vigente": las contradicciones seguirían a la vista de cada sesión nueva.
 
+### D-24 — Regla con pocos candidatos (aprueba P-12)
+
+- **Fecha:** 2026-11-28
+- **Decisión:**
+  - Con **2** candidatos se presentan los 2, diciendo que son los disponibles.
+  - Con **1** se presenta y se ofrece esperar hasta **48 h** a un segundo candidato.
+  - Con **0** se informa con honestidad y se ofrece avisar cuando haya uno.
+  - **Nunca** se rellena con prestadores no verificados ni de otra especialidad.
+  - Durante el piloto se presentan **2–3 candidatos**, no 3–5, por la oferta disponible.
+- **Motivo:** honestidad (D-09), oferta limitada (R-02) y problemas no urgentes (D-08), que permiten esperar 48 h.
+- **Implicaciones:** resuelve la inconsistencia 5 del análisis. H-03 se reformula en PS-002 para lo que el piloto sí puede probar (ver D-25).
+
+### D-25 — Criterios de éxito del piloto y puerta de la semana 13
+
+- **Fecha:** 2026-11-28
+- **Decisión:** se aprueban los umbrales de PS-010 §7.2 y la puerta de §7.3, con cuatro ajustes:
+  1. **H-06 pasa a ser crítica** (≥ 70% de trabajos confirmados por el cliente en 7 días o menos). Con ella son 6 críticas y la regla "4 de 6, incluidas H-04 y H-07" queda consistente (antes la tabla tenía solo 5).
+  2. **H-08 con cifras absolutas:** ≥ 30% de clientes declaran que volverían a usar ProServi **y** al menos **2 clientes** hacen una segunda solicitud real. Sustituye la redacción ambigua "de los cuales ≥ 10%".
+  3. **H-02 se mide sobre personas que piden el enlace** del formulario por WhatsApp (≥ 60% lo envían completo), porque las herramientas de formulario gratuitas no registran inicios abandonados.
+  4. **H-03 se reformula** como "presentar 2–3 candidatos lleva al cliente a elegir". La comparación contra una sola recomendación o una lista larga queda para el MVP.
+- **Motivo:** con 20–40 contrataciones, los umbrales deben ser medibles a mano y no ambiguos. El historial verificado (H-06) es el diferenciador central.
+- **Implicaciones:** PS-011 puede afinar los métodos de medición; cambiar un umbral o la regla de la puerta requiere una nueva decisión.
+
+### D-26 — Recalibración del calendario del plan (ajusta fechas de D-15)
+
+- **Fecha:** 2026-11-28
+- **Contexto:** el plan de D-15 contaba desde el 2026-10-09; al 2026-11-28 el calendario marcaba la semana 8, pero el trabajo iba en la semana 1–2.
+- **Decisión:** se conservan los bloques y la duración de D-15, con **semana 1 = lunes 2026-11-30**:
+
+  | Semanas | Fechas | Actividad |
+  |---|---|---|
+  | 1–2 | 2026-11-30 a 2026-12-13 | PS-010 1.0 y PS-011 (plan de validación) |
+  | 2–4 | 2026-12-07 a 2026-12-27 | Aviso de privacidad y términos; entrevistas; reclutamiento |
+  | 5–12 | 2026-12-28 a 2027-02-21 | Piloto manual |
+  | 13 | 2027-02-22 a 2027-02-28 | Puerta: seguir, ajustar o pivotar |
+
+  Las horas disponibles siguen siendo las de D-14 (10–20 h por semana).
+- **Implicaciones:**
+  - **H-10 (Buen Fin) queda sin evidencia, fuera de ventana:** el Buen Fin 2026 ocurrió antes del piloto.
+  - El piloto sigue en temporada baja de aire acondicionado (diciembre a febrero); la nota de D-16 sigue vigente.
+  - **PENDIENTE:** las semanas 4 y 5 coinciden con Navidad y Año Nuevo. Valorar en PS-011 si las entrevistas se adelantan y si el piloto arranca de forma suave en la semana 6 (2027-01-04).
+
 ---
 
 ## 4. Propuestas
@@ -236,7 +282,7 @@ Se tomaron en el *Prompt maestro de contexto v1.0* y se migraron desde el análi
 | P-09 | Evaluar un monolito modular como arquitectura inicial | Pendiente; se decide en PS-050 después del piloto |
 | P-10 | Tratar el código existente (`backend/`, `frontend/`, `database/`) como prototipo congelado: no se le agregan funciones y el modelo de dominio del MVP se rediseña desde PS-020/PS-021 | **Aprobada** → D-21 |
 | P-11 | Para el MVP, evaluar .NET con páginas generadas en servidor (Razor Pages o Blazor) en lugar de Angular, por D-14 | Pendiente; insumo para P-09 y PS-050 |
-| P-12 | Regla con pocos candidatos: si hay 2 se presentan los 2, diciendo que son los disponibles; si hay 1 se presenta y se ofrece esperar a un segundo candidato hasta 48 h; si hay 0 se informa con honestidad, se ofrece avisar cuando haya uno y nunca se rellena con prestadores no verificados ni de otra especialidad. Durante el piloto se presentan 2–3 candidatos, no 3–5, por la oferta disponible | Pendiente; se propone en PS-010 (resuelve la inconsistencia 5 del análisis y apoya R-02) |
+| P-12 | Regla con pocos candidatos: si hay 2 se presentan los 2, diciendo que son los disponibles; si hay 1 se presenta y se ofrece esperar a un segundo candidato hasta 48 h; si hay 0 se informa con honestidad, se ofrece avisar cuando haya uno y nunca se rellena con prestadores no verificados ni de otra especialidad. Durante el piloto se presentan 2–3 candidatos, no 3–5, por la oferta disponible | **Aprobada** → D-24 |
 
 ### Contexto de P-10
 

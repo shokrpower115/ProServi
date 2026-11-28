@@ -10,7 +10,7 @@ Plataforma que ayuda a hogares de **Culiacán, Sinaloa** (D-03) a resolver un pr
 - No se prometen garantías (D-09).
 
 ## Estado actual
-- **Etapa 0: validación manual.** Plan de unas 13 semanas hasta enero de 2027, aproximadamente (D-15). **Sin código de producción antes de la semana 13.**
+- **Etapa 0: validación manual.** Plan de 13 semanas, del 2026-11-30 al 2027-02-28 (D-15, D-26); piloto manual del 2026-12-28 al 2027-02-21. PS-010 (definición de producto) está aprobado 1.0. **Sin código de producción antes de la semana 13.**
 - `backend/`, `frontend/` y `database/` son un **prototipo congelado** (D-21): no se les agregan funciones.
 - Recursos: fundador único, 10–20 h por semana, $500–2,000 MXN al mes. Domina C#/.NET y SQL/PostgreSQL; no domina Angular ni despliegue (D-14). Dimensionar todo para eso.
 
