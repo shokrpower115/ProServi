@@ -2,12 +2,14 @@
 
 | Campo | Valor |
 |---|---|
-| Estado | Aprobado 1.0 |
+| Estado | Aprobado 1.1 (orden de construcción ajustado por D-27) |
 | Fecha | 2026-11-28 |
 | Responsable | Moisés Barraza (fundador) |
-| Depende de | PS-001 (D-01 a D-26), PS-002 (H-01 a H-10) |
+| Depende de | PS-001 (D-01 a D-27), PS-002 (H-01 a H-10) |
 
 **Propósito:** definir qué es ProServi, para quién es, qué incluye el piloto manual y qué incluirá el MVP. También deja explícito lo que **no** se hace y cómo sabremos si el piloto funcionó.
+
+**Cambio de orden (D-27):** primero se construye el MVP base (§6.2) y después se hace el **periodo de prueba con usuarios reales** sobre él, que sustituye al piloto manual. El flujo de §5 y los criterios de §7 siguen vigentes y se aplican a ese periodo de prueba. Donde el texto dice "piloto", léase "periodo de prueba con el MVP". La §6.1 queda como referencia, ya no vigente.
 
 **Nota:** los umbrales y la puerta de la sección 7 están aprobados (D-25). PS-011 puede afinar los métodos de medición; cambiar un umbral requiere una nueva decisión.
 
@@ -87,7 +89,9 @@ Reglas de la ficha:
 
 ## 6. Alcance
 
-### 6.1 Piloto manual (semanas 5–12: 2026-12-28 a 2027-02-21, D-26)
+### 6.1 Piloto manual (no vigente: reemplazado por D-27)
+
+> Se conserva como referencia. Sus exclusiones siguen aplicando al periodo de prueba, salvo "software propio", que D-27 elimina.
 
 **Incluye:**
 - El flujo completo de la §5 con herramientas existentes: WhatsApp Business, formulario en línea y hoja de cálculo.
@@ -111,9 +115,9 @@ Reglas de la ficha:
 - ❌ Constancia de no antecedentes penales (D-19; se reconsidera según R-06)
 - ❌ Clientes empresariales, condominios o "ProServi Empresas"
 
-### 6.2 MVP (después de la semana 13) — preliminar
+### 6.2 MVP base (se construye primero, D-27)
 
-El MVP **solo se construye si la puerta de la semana 13 lo aprueba** (§7.3). Su alcance definitivo se escribe en PS-020 con los escenarios reales del piloto. Por ahora se espera que incluya, como mínimo:
+El MVP base se construye **antes** del periodo de prueba (D-27). Es funcional pero no perfecto. Su alcance definitivo se escribe en PS-020, que puede recortar esta lista. Se espera que incluya:
 
 - Formulario guiado por problema, con "No sé" y revisión humana (D-04).
 - Describir el problema y ver candidatos **antes** de crear cuenta; la cuenta se pide al enviar la solicitud (P-07).
@@ -143,7 +147,7 @@ La arquitectura y el stack del MVP se deciden en PS-050 (P-09, P-11). El prototi
 ### 7.1 Reglas de medición
 
 - Toda métrica se calcula **con y sin** los trabajos del familiar experto (D-17). La que cuenta para la puerta es **sin** ellos.
-- Las métricas se evalúan **por especialidad** cuando aplica. El piloto cae de diciembre a febrero, temporada baja de aire acondicionado: una demanda baja en esa especialidad no cuenta como señal negativa (D-16, D-26).
+- Las métricas se evalúan **por especialidad** cuando aplica. Si el periodo de prueba cae en temporada baja de aire acondicionado (aprox. noviembre a febrero), una demanda baja en esa especialidad no cuenta como señal negativa (D-16, D-27).
 - Unas decenas de contrataciones no prueban el modelo financiero: H-05 se evalúa como señal, no como prueba.
 
 ### 7.2 Umbrales propuestos
@@ -165,9 +169,9 @@ Umbrales aprobados en D-25. Hay **6 métricas críticas** para la puerta.
 | H-05 | Prestadores que aceptan la oferta concreta de cobro o declaran un esquema aceptable | ≥ 30% | No (señal) |
 | R-10 | Mediana del tiempo operativo del fundador por contratación | Registrar; meta orientativa ≤ 60 min | No |
 
-### 7.3 Puerta de la semana 13 (E-09)
+### 7.3 Puerta al cierre del periodo de prueba (E-09)
 
-Semana del 2027-02-22 al 2027-02-28 (D-26). Las 6 críticas son H-01, H-02, H-04, H-06, H-07 y H-08 (D-25). La decisión se registra en PS-001 con su justificación.
+Se aplica al terminar el periodo de prueba con el MVP base (D-27); la fecha se fija cuando estén PS-020 y PS-050. Las 6 críticas son H-01, H-02, H-04, H-06, H-07 y H-08 (D-25). La decisión se registra en PS-001 con su justificación.
 
 | Resultado | Condición propuesta | Qué sigue |
 |---|---|---|
@@ -178,7 +182,7 @@ Semana del 2027-02-22 al 2027-02-28 (D-26). Las 6 críticas son H-01, H-02, H-04
 ## 8. Preguntas pendientes
 
 - PENDIENTE (D-16): los 2 o 3 sectores de Culiacán en los que se concentra la difusión. Se resuelve en PS-011.
-- PENDIENTE (D-26): cómo manejar Navidad y Año Nuevo en las semanas 4 y 5 (¿adelantar entrevistas?, ¿arranque suave del piloto en la semana 6?). Se resuelve en PS-011.
+- PENDIENTE (D-27): duración del periodo de prueba y volumen esperado (antes, 20–40 contrataciones en 8 semanas). Se fija en PS-011.
 - PENDIENTE: cómo se registrará el portafolio declarado en el piloto (fotos por WhatsApp, carpeta compartida…). Opción a evaluar: fotos de antes y después de cada trabajo (D-23). Se define en PS-011.
 - PENDIENTE (insumo de PS-011, D-23): agregar a las guías de entrevista el perfil del cliente (edad, tipo de hogar, uso de tecnología) y, para prestadores, cómo consiguen clientes hoy y qué les duele de eso.
 - PENDIENTE (insumo de PS-040, D-23): insignias derivadas de datos separados (años de experiencia, trabajos confirmados), nunca como sello único (D-07).

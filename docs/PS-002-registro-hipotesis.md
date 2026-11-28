@@ -33,7 +33,7 @@
 ## 2. Notas para el diseño del piloto (insumo para PS-011)
 
 - **Medición separada del familiar experto (D-17).** Toda métrica de H-03, H-04 y H-08 se calcula **con y sin** sus trabajos.
-- **Temporada.** El piloto ocurre entre finales de diciembre y febrero (D-26), temporada baja de aire acondicionado. H-07 se evalúa por especialidad, no en conjunto.
+- **Temporada.** Las fechas del periodo de prueba se fijan al terminar la fase A (D-27). Si cae en temporada baja de aire acondicionado (aprox. noviembre a febrero), H-07 se evalúa por especialidad, no en conjunto, y una demanda baja de aire acondicionado no cuenta como señal negativa.
 - **Tamaño.** Unas decenas de contrataciones (meta orientativa: 20–40) bastan para ver patrones de confirmación, cancelación y recontratación, pero no para probar el modelo financiero (H-05).
 
 ## 3. Experimentos

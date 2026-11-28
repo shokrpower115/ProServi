@@ -2,8 +2,8 @@
 
 | Campo | Valor |
 |---|---|
-| Estado | Aprobado 1.0 |
-| Fecha | 2026-10-09 |
+| Estado | Aprobado 1.1 (plan por D-27) |
+| Fecha | 2026-11-28 |
 | Responsable | Moisés Barraza (fundador) |
 | Depende de | — |
 
@@ -36,20 +36,20 @@
 | ID | Documento | Estado | Depende de |
 |---|---|---|---|
 | PS-000 | [Índice maestro y convenciones](PS-000-indice-y-convenciones.md) | Aprobado 1.0 | — |
-| PS-001 | [Registro de decisiones](PS-001-registro-decisiones.md) | Aprobado 1.1 | — |
+| PS-001 | [Registro de decisiones](PS-001-registro-decisiones.md) | Aprobado 1.2 | — |
 | PS-002 | [Registro de hipótesis y experimentos](PS-002-registro-hipotesis.md) | Aprobado 1.1 | — |
-| PS-003 | [Registro de riesgos](PS-003-registro-riesgos.md) | Aprobado 1.0 | — |
-| PS-010 | [Definición de producto](PS-010-definicion-producto.md) | Aprobado 1.0 | PS-001, PS-002 |
-| PS-011 | Plan de validación (entrevistas, piloto manual, embudo) | Pendiente | PS-010 |
-| PS-012 | Investigación de mercado local | Pendiente (requiere entrevistas) | PS-011 |
-| PS-020 | Especificación funcional | Pendiente (después del piloto) | PS-010, PS-012 |
-| PS-021 | Reglas de negocio | Pendiente | PS-020, PS-030 |
-| PS-022 | Requisitos no funcionales, seguridad y privacidad | Pendiente | PS-020, PS-060 |
+| PS-003 | [Registro de riesgos](PS-003-registro-riesgos.md) | Aprobado 1.1 | — |
+| PS-010 | [Definición de producto](PS-010-definicion-producto.md) | Aprobado 1.1 | PS-001, PS-002 |
+| PS-020 | Especificación funcional del MVP base | **Siguiente** (fase A, D-27) | PS-010 |
+| PS-050 | Arquitectura técnica y stack (ADR; P-09, P-11) | **Siguiente** (fase A, D-27) | PS-020 |
+| PS-021 | Reglas de negocio | Pendiente (fase A, lo mínimo) | PS-020 |
+| PS-022 | Requisitos no funcionales, seguridad y privacidad | Pendiente (fase A, lo mínimo) | PS-020, PS-060 |
+| PS-040 | UX/UI y sistema de diseño | Pendiente (fase B) | PS-020 |
+| PS-060 | Lista de verificación legal (aviso de privacidad, términos) | Pendiente (antes de recibir datos reales) | PS-010 |
+| PS-011 | Plan de validación con el MVP (periodo de prueba, medición, embudo) | Pendiente (antes del periodo de prueba) | PS-010, PS-020 |
 | PS-030 | Modelo operativo | Pendiente | PS-011 |
-| PS-031 | Modelo de negocio y financiero | Pendiente (requiere datos del piloto) | PS-012 |
-| PS-040 | UX/UI y sistema de diseño | Pendiente | PS-020 |
-| PS-050 | Arquitectura técnica (ADR) | Pendiente (después del piloto) | PS-020, PS-021, PS-022 |
-| PS-060 | Lista de verificación legal | Pendiente | PS-010, PS-030 |
+| PS-012 | Investigación de mercado local | Pendiente (durante el periodo de prueba) | PS-011 |
+| PS-031 | Modelo de negocio y financiero | Pendiente (requiere datos del periodo de prueba) | PS-012 |
 
 ## 3. Fuentes y material heredado
 
@@ -62,30 +62,32 @@
 | `CLAUDE.md`, `docs/decisiones.md`, `docs/pendientes.md` | Puerta de entrada para Claude Code, índice de decisiones con enlaces y pendientes de la siguiente sesión | Vigentes (D-22, D-23). No sustituyen a PS-001 ni a PS-000 |
 | `backend/`, `frontend/`, `database/` | Prototipo de código: login y registro (.NET 9 + Angular 21 + PostgreSQL) | **Congelado** (D-21). No se le agregan funciones |
 
-## 4. Plan vigente (D-15, fechas de D-26)
+## 4. Plan vigente (D-27)
 
-Horizonte: 13 semanas, del 2026-11-30 al 2027-02-28. Sin código de producción antes de la semana 13.
+Primero se construye un MVP base, funcional pero no perfecto. Sobre él se hace el periodo de prueba con usuarios reales y la puerta de seguir, ajustar o pivotar (D-25). Las fechas se fijan al terminar la fase A (PENDIENTE de D-27). El plan anterior (D-15, D-26) queda reemplazado.
 
-| Semanas | Fechas | Actividad | Entregables del análisis |
-|---|---|---|---|
-| 1–2 | 2026-11-30 a 2026-12-13 | Decisiones, registros vivos, definición de producto y plan de validación | E-01 a E-04 |
-| 2–4 | 2026-12-07 a 2026-12-27 | Aviso de privacidad y términos mínimos; entrevistas (10–15 clientes, 8–10 prestadores); reclutamiento | E-05, E-06 |
-| 5–12 | 2026-12-28 a 2027-02-21 | Piloto manual (WhatsApp, formularios, hoja de cálculo). Cada caso real se registra como escenario | E-07 |
-| 13 | 2027-02-22 a 2027-02-28 | Revisión de hipótesis, decisión de seguir, ajustar o pivotar, y especificación del MVP | E-08 a E-10 |
+| Fase | Actividad | Documentos |
+|---|---|---|
+| A. Definición | Alcance del MVP base (recortando PS-010 §6.2 si hace falta), reglas mínimas, stack y arquitectura, estimación de calendario | PS-020, PS-021, PS-022, PS-050 |
+| B. Construcción | MVP base. **En paralelo:** aviso de privacidad y términos, reclutamiento de prestadores, árbol de preguntas con el asesor experto | PS-040, PS-060 |
+| C. Periodo de prueba | El flujo de PS-010 §5 con clientes y prestadores reales, sin comisión (D-18). Cada incidencia se registra como escenario | PS-011 |
+| D. Puerta | Revisión de las 6 métricas críticas: seguir, ajustar o pivotar (PS-010 §7.3) | PS-001 |
 
-Las semanas 4 y 5 coinciden con Navidad y Año Nuevo (PENDIENTE de D-26, se resuelve en PS-011).
+Condiciones para abrir la fase C: aviso de privacidad vigente (E-05) y al menos 3 prestadores verificados por especialidad abierta (D-16, D-19).
 
 ## 5. Próximos pasos
 
 - [x] E-01: decisiones 1 a 6 de la sección 8 respondidas (D-14 a D-20)
 - [x] E-02: PS-000 a PS-003 aprobados (1.0)
-- [x] E-03: PS-010 Definición de producto aprobada 1.0 (2026-11-28; D-24, D-25, D-26)
-- [ ] E-04: PS-011 Plan de validación
+- [x] E-03: PS-010 Definición de producto aprobada (1.0 el 2026-11-28; 1.1 por D-27)
+- [ ] PS-020: especificación funcional del MVP base
+- [ ] PS-050: stack y arquitectura (decidir P-09 y P-11)
+- [ ] E-04: PS-011 Plan de validación con el MVP (antes del periodo de prueba)
 - [ ] Cambiar la contraseña de PostgreSQL expuesta en el historial de Git (R-15)
 - [ ] Reclutar 2 plomeros y 1 electricista (R-02)
 - [ ] Sesión con el asesor experto para el primer árbol de preguntas del formulario guiado (D-17, R-09)
 
 ## 6. Preguntas pendientes
 
-- PENDIENTE: las 13 preguntas abiertas de §6.4 del prompt maestro (precios, cotizaciones, cancelaciones, inasistencias, alcance, multiespecialidad, etc.). Se resolverán con evidencia del piloto y se registrarán en PS-001.
+- PENDIENTE: las 13 preguntas abiertas de §6.4 del prompt maestro (precios, cotizaciones, cancelaciones, inasistencias, alcance, multiespecialidad, etc.). Las que bloqueen el MVP base se resuelven en PS-021; el resto, con evidencia del periodo de prueba. Todas se registran en PS-001.
 - PENDIENTE: el *Prompt maestro de contexto v1.0* no está en el repositorio. Si existe como archivo, conviene guardarlo en `docs/fuentes/`.

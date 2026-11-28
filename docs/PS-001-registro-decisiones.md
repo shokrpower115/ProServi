@@ -2,7 +2,7 @@
 
 | Campo | Valor |
 |---|---|
-| Estado | Aprobado 1.1 (D-22 a D-26) |
+| Estado | Aprobado 1.2 (D-22 a D-27) |
 | Fecha | 2026-11-28 |
 | Responsable | Moisés Barraza (fundador) |
 | Depende de | — |
@@ -33,7 +33,7 @@
 | D-12 | Dirección visual: base gris; azul y verde para acciones | Prompt maestro v1.0 | Vigente (preliminar) |
 | D-13 | Evaluación bilateral cliente ↔ prestador | Prompt maestro v1.0 | Vigente |
 | D-14 | Recursos del proyecto: fundador único, 10–20 h/semana, $500–2,000 MXN/mes | 2026-10-09 | Vigente |
-| D-15 | Validar con piloto manual antes de construir; horizonte de unas 13 semanas | 2026-10-09 | Vigente (fechas ajustadas por D-26) |
+| D-15 | Validar con piloto manual antes de construir; horizonte de unas 13 semanas | 2026-10-09 | Reemplazada por D-27 |
 | D-16 | Especialidades: plomería, electricidad residencial y aire acondicionado; servicio en toda la ciudad | 2026-10-09 | Vigente |
 | D-17 | Papel del familiar experto: asesor y prestador con reglas | 2026-10-09 | Vigente |
 | D-18 | Sin comisión durante el piloto; se mide la disposición a pagar | 2026-10-09 | Vigente |
@@ -44,7 +44,8 @@
 | D-23 | Se archiva el kit inicial (01–05) y `CLAUDE.md` pasa a ser la puerta de entrada | 2026-11-28 | Vigente |
 | D-24 | Regla con pocos candidatos (aprueba P-12) | 2026-11-28 | Vigente |
 | D-25 | Criterios de éxito del piloto y puerta de la semana 13 | 2026-11-28 | Vigente |
-| D-26 | Recalibración del calendario: semana 1 = 2026-11-30 | 2026-11-28 | Vigente |
+| D-26 | Recalibración del calendario: semana 1 = 2026-11-30 | 2026-11-28 | Reemplazada por D-27 |
+| D-27 | Construir primero un MVP base y validar sobre él (reemplaza D-15 y D-26) | 2026-11-28 | Vigente |
 
 ---
 
@@ -87,6 +88,8 @@ Se tomaron en el *Prompt maestro de contexto v1.0* y se migraron desde el análi
   - Para el MVP, el frontend y el despliegue son las áreas de mayor costo de aprendizaje (ver P-11).
 
 ### D-15 — Validar antes de construir (aprueba P-01)
+
+> **Reemplazada por D-27** (2026-11-28).
 
 - **Fecha:** 2026-10-09
 - **Decisión:**
@@ -248,6 +251,8 @@ Se tomaron en el *Prompt maestro de contexto v1.0* y se migraron desde el análi
 
 ### D-26 — Recalibración del calendario del plan (ajusta fechas de D-15)
 
+> **Reemplazada por D-27** (2026-11-28), el mismo día.
+
 - **Fecha:** 2026-11-28
 - **Contexto:** el plan de D-15 contaba desde el 2026-10-09; al 2026-11-28 el calendario marcaba la semana 8, pero el trabajo iba en la semana 1–2.
 - **Decisión:** se conservan los bloques y la duración de D-15, con **semana 1 = lunes 2026-11-30**:
@@ -264,6 +269,30 @@ Se tomaron en el *Prompt maestro de contexto v1.0* y se migraron desde el análi
   - **H-10 (Buen Fin) queda sin evidencia, fuera de ventana:** el Buen Fin 2026 ocurrió antes del piloto.
   - El piloto sigue en temporada baja de aire acondicionado (diciembre a febrero); la nota de D-16 sigue vigente.
   - **PENDIENTE:** las semanas 4 y 5 coinciden con Navidad y Año Nuevo. Valorar en PS-011 si las entrevistas se adelantan y si el piloto arranca de forma suave en la semana 6 (2027-01-04).
+
+### D-27 — Construir primero un MVP base y validar sobre él (reemplaza D-15 y D-26)
+
+- **Fecha:** 2026-11-28
+- **Contexto:** con el calendario de D-26, las entrevistas, el reclutamiento y el arranque del piloto caían en diciembre y en Navidad y Año Nuevo, cuando es más difícil conseguir gente.
+- **Decisión:**
+  - Primero se construye un **MVP base, funcional pero no perfecto**, con el alcance de PS-010 §6.2, que se puede recortar en PS-020.
+  - Sobre ese MVP se hace el **periodo de prueba con usuarios reales**, que sustituye al piloto manual. Se aplican el mismo flujo (PS-010 §5), los mismos criterios y la misma puerta de seguir, ajustar o pivotar (D-25).
+  - Se eliminan la regla "sin código de producción antes de la semana 13" y el calendario de D-26.
+- **Lo que no cambia:**
+  - las decisiones de producto: D-01 a D-13, D-16, D-17, D-19 y D-24;
+  - sin comisión durante el periodo de prueba (D-18);
+  - el prototipo existente sigue congelado y el MVP se diseña desde cero (D-21);
+  - recursos de D-14 (10–20 h por semana).
+- **Alternativas descartadas:**
+  - Validar con piloto manual antes de construir (D-15): las fechas complican conseguir participantes.
+  - Herramienta pequeña para operar el piloto, con la comunicación por WhatsApp: el fundador prefiere una estructura de producto completa sobre la cual probar.
+- **Implicaciones:**
+  - **R-04 vuelve a probabilidad alta** (PS-003). Se mitiga manteniendo el MVP acotado a PS-010 §6.2 y sin añadir funciones antes de la puerta.
+  - Las decisiones de **stack y arquitectura** (P-09, P-11) pasan a ser lo siguiente, en PS-050, junto con la especificación ligera del MVP (PS-020).
+  - El aviso de privacidad y los términos mínimos (E-05) deben estar listos **antes** de que el MVP reciba datos reales.
+  - El reclutamiento de prestadores (R-02) sigue siendo necesario antes del periodo de prueba y puede hacerse en paralelo a la construcción.
+  - Con software propio, H-02 puede volver a medirse como formularios iniciados frente a completados. Se precisa en PS-011.
+- **PENDIENTE:** el calendario estimado de construcción y la fecha del periodo de prueba se definen cuando estén el alcance (PS-020) y el stack (PS-050).
 
 ---
 

@@ -2,8 +2,8 @@
 
 | Campo | Valor |
 |---|---|
-| Estado | Aprobado 1.0 |
-| Fecha | 2026-10-09 |
+| Estado | Aprobado 1.1 (R-04 por D-27) |
+| Fecha | 2026-11-28 |
 | Responsable | Moisés Barraza (fundador) |
 | Depende de | — |
 
@@ -20,7 +20,7 @@
 | R-01 | Clientes y prestadores contratan fuera de la plataforma después del primer contacto | Comercial | Alta | Crítico | Media | Abierto |
 | R-02 | Oferta insuficiente por especialidad y zona al abrir | Comercial | Alta | Crítico | Media | Abierto, con brecha conocida |
 | R-03 | Nadie paga la comisión, o el cobro expulsa a una de las partes | Comercial | Media-alta | Alto | Alta | Mitigado en el piloto (D-18) |
-| R-04 | El fundador invierte meses en documentación y código antes de validar | Operativo | Media → **Baja** | Alto | Baja | Mitigado (D-15) |
+| R-04 | El fundador invierte meses en documentación y código antes de validar | Operativo | **Alta** (D-27) | Alto | Baja | Abierto: aceptado por D-27 |
 | R-05 | Exposición de domicilios o datos personales del cliente | Seguridad / legal | Media | Crítico | Baja | Abierto |
 | R-06 | Incidente de seguridad física en un servicio (cliente o prestador) | Reputación / seguridad | Baja-media | Crítico | Alta | Abierto |
 | R-07 | Reseñas falsas o contrataciones simuladas | Reputación | Media (crece con el tamaño) | Alto | Media | Abierto |
@@ -52,7 +52,10 @@
 - Considerar alternativas: suscripción del prestador o cuota por solicitud aceptada.
 
 ### R-04 — Construir demasiado pronto
-- Piloto manual primero y sin código de producción antes de la semana 13 (D-15).
+- ~~Piloto manual primero y sin código de producción antes de la semana 13 (D-15).~~ Reemplazado por D-27: se construye primero un MVP base.
+- Mantener el MVP acotado a PS-010 §6.2 y a lo que fije PS-020. Ninguna función nueva antes de la puerta (D-25).
+- Fecha objetivo para el periodo de prueba, fijada en cuanto estén PS-020 y PS-050, y revisada si se recorre.
+- Reclutar prestadores en paralelo a la construcción, para no terminar el MVP sin oferta (R-02).
 - Documentación mínima suficiente por fase.
 
 ### R-05 — Exposición de datos del cliente
