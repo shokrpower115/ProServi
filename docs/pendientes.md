@@ -5,7 +5,7 @@ Actualizado: 2026-11-28. Plan vigente en [PS-000 §4](PS-000-indice-y-convencion
 ## Siguiente sesión (propuesta): arranque de la fase B, a partir del 2026-12-07
 1. **Base técnica (PS-050 ADR-03, 05 y 10):** crear la solución en `src/ProServi.Web` y `tests/ProServi.Tests` con .NET 10, Razor Pages, Identity y PostgreSQL local; primera migración; CI en GitHub Actions.
 2. **Modelo de datos** inicial a partir de PS-020 §3, desde cero (D-21).
-3. Primer despliegue a Azure, en cuanto la cuenta esté lista (ver acciones del fundador).
+3. Primer despliegue a Azure, cuando la base local funcione. La cuenta se crea en ese momento (ver acciones del fundador).
 
 ## Antes o en paralelo (fase A residual y fase B)
 - **PS-021 y PS-022, lo mínimo:** reglas que falten para construir y requisitos básicos de seguridad y privacidad (qué se cifra, cuánto tiempo se guarda, quién accede).
@@ -16,7 +16,7 @@ Actualizado: 2026-11-28. Plan vigente en [PS-000 §4](PS-000-indice-y-convencion
 
 ## Acciones del fundador
 - [ ] Instalar el SDK de .NET 10 (antes del 2026-12-07).
-- [ ] Crear la cuenta de Azure y confirmar precios con su calculadora (ADR-09).
+- [ ] Crear la cuenta de Azure **justo antes del primer despliegue** (aprox. 2.ª–3.ª semana de diciembre), no antes: el crédito de 30 días y los servicios gratis de 12 meses cuentan desde el registro. Antes de registrarse, revisar en la página de servicios gratuitos si App Service y PostgreSQL Flexible B1ms están incluidos. Al crearla, configurar una alerta de presupuesto en *Cost Management* (p. ej., $500 MXN) y confirmar precios con la calculadora (ADR-09).
 - [ ] Elegir y registrar el **dominio** (pendiente de D-30).
 - [ ] Cambiar la contraseña de PostgreSQL (R-15).
 - [ ] Reclutar 2 plomeros y 1 electricista antes del 2027-03-15 (R-02, D-31).
