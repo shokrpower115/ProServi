@@ -1,0 +1,47 @@
+# CI del MVP base (PS-050, ADR-10): compila y corre las pruebas en cada push y pull request.
+# El despliegue a Azure se agrega cuando exista la cuenta (ver docs/pendientes.md).
+name: CI
+
+on:
+  push:
+    branches: ["**"]
+  pull_request:
+    branches: [main]
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  compilar-y-probar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+
+    steps:
+      - name: Obtener el código
+        uses: actions/checkout@v5
+
+      - name: Instalar .NET (versión de global.json)
+        uses: actions/setup-dotnet@v5
+        with:
+          global-json-file: global.json
+
+      - name: Restaurar paquetes
+        run: dotnet restore ProServi.slnx
+
+      - name: Compilar
+        run: dotnet build ProServi.slnx --configuration Release --no-restore
+
+      - name: Probar
+        run: dotnet test ProServi.slnx --configuration Release --no-build --logger "trx;LogFileName=resultados.trx"
+
+      - name: Guardar resultados de pruebas
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: resultados-pruebas
+          path: "**/TestResults/*.trx"
+          retention-days: 7
