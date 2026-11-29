@@ -16,7 +16,7 @@ Plataforma que ayuda a hogares de **Culiacán, Sinaloa** (D-03) a resolver un pr
   - D. Puerta: semana del 2027-05-10.
 - Aprobados: PS-010 1.1 (producto), PS-020 1.0 (especificación funcional) y PS-050 1.0 (stack).
 - **Stack (D-30):** monolito modular ASP.NET Core en .NET 10, Razor Pages + htmx + Bootstrap, PostgreSQL con EF Core, ASP.NET Core Identity y despliegue en Azure con GitHub Actions. El código nuevo va en `src/` y `tests/`.
-- `backend/`, `frontend/` y `database/` son un **prototipo congelado** (D-21): no se les agregan funciones. El MVP se diseña desde cero.
+- El prototipo anterior (.NET 9 + Angular) se eliminó del árbol y queda en la etiqueta Git `prototipo-2026-03` (D-21, D-32). No se reutiliza: el MVP se diseña desde cero.
 - Recursos: fundador único, 10–20 h por semana, $500–2,000 MXN al mes. Domina C#/.NET y SQL/PostgreSQL; no domina Angular ni despliegue (D-14). Dimensionar todo para eso.
 
 ## Al empezar una sesión, leer en este orden
@@ -36,3 +36,4 @@ Plataforma que ayuda a hogares de **Culiacán, Sinaloa** (D-03) a resolver un pr
 ## Material no vigente
 - `docs/archivo/` — visión anterior (2026-03) y kit inicial (2026-11). Solo como referencia histórica.
 - `_archivo/proservi.zip` — kit inicial original.
+- Etiqueta Git `prototipo-2026-03` — prototipo de código anterior (D-32).

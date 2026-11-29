@@ -39,7 +39,7 @@
 | D-18 | Sin comisión durante el piloto; se mide la disposición a pagar | 2026-10-09 | Vigente |
 | D-19 | Verificación mínima del prestador: "identidad comprobada" | 2026-10-09 | Vigente |
 | D-20 | Documentación en Markdown en `docs/` con convención `PS-NNN` | 2026-10-09 | Vigente |
-| D-21 | El código existente es un prototipo congelado | 2026-10-09 | Vigente |
+| D-21 | El código existente es un prototipo congelado | 2026-10-09 | Vigente; el código salió del árbol por D-32 |
 | D-22 | PS-001 sigue siendo el registro único; `decisiones.md` solo enlaza | 2026-11-28 | Vigente |
 | D-23 | Se archiva el kit inicial (01–05) y `CLAUDE.md` pasa a ser la puerta de entrada | 2026-11-28 | Vigente |
 | D-24 | Regla con pocos candidatos (aprueba P-12) | 2026-11-28 | Vigente |
@@ -50,6 +50,7 @@
 | D-29 | Alcance y reglas del MVP base (PS-020 1.0) | 2026-11-28 | Vigente |
 | D-30 | Stack y arquitectura del MVP base (PS-050 1.0; aprueba P-09 y P-11) | 2026-11-28 | Vigente |
 | D-31 | Calendario: construcción desde el 2026-12-07; periodo de prueba objetivo desde el 2027-03-15 | 2026-11-28 | Vigente |
+| D-32 | Se elimina el prototipo del árbol de trabajo; queda en la etiqueta `prototipo-2026-03` | 2026-11-28 | Vigente |
 
 ---
 
@@ -189,6 +190,8 @@ Se tomaron en el *Prompt maestro de contexto v1.0* y se migraron desde el análi
   - Se confirma el borrado de los 6 `.md` heredados de la raíz.
 
 ### D-21 — El código existente es un prototipo congelado (aprueba P-10)
+
+> **Complementada por D-32** (2026-11-28): el código ya no está en el árbol de trabajo; se recupera con la etiqueta `prototipo-2026-03`.
 
 - **Fecha:** 2026-10-09
 - **Decisión:**
@@ -353,6 +356,21 @@ Se tomaron en el *Prompt maestro de contexto v1.0* y se migraron desde el análi
 - **Condiciones para abrir la fase C el 2027-03-15:** aviso de privacidad y términos vigentes (E-05) y al menos 3 prestadores verificados por especialidad abierta (D-16, D-19).
 - **Si la construcción se atrasa:** primero se aplican los recortes de PS-020 §4; solo después se mueve la fecha, y el cambio se registra aquí.
 - **Implicaciones:** el periodo de prueba cae al inicio de la temporada de calor en Culiacán, así que se espera más demanda de aire acondicionado que en el calendario anterior.
+
+### D-32 — Se elimina el prototipo del árbol de trabajo (complementa D-21)
+
+- **Fecha:** 2026-11-28
+- **Contexto:** con D-30 el MVP se construye desde cero en `src/` y `tests/`, con Razor Pages en lugar de Angular. El prototipo (`backend/`, `frontend/`, `database/`) no se iba a reutilizar. Mantenerlo dejaba dos soluciones en el repositorio, una de ellas en .NET 9 (sin soporte) y con dependencias de Angular sin mantener.
+- **Decisión:**
+  - Se crea la etiqueta anotada **`prototipo-2026-03`** sobre el último commit que contiene el prototipo.
+  - Se eliminan `backend/`, `frontend/` y `database/` del árbol de trabajo y del disco. Lo que no estaba en Git eran solo salidas de compilación (`bin/`, `obj/`, `.angular/`, `node_modules/`).
+  - **No se reescribe el historial:** el código sigue en Git y se recupera con `git checkout prototipo-2026-03`.
+- **Alternativas descartadas:**
+  - Dejarlo en su lugar: dos soluciones y riesgo de confusión.
+  - Moverlo a `_archivo/`: seguiría en el árbol y podría colarse en el CI.
+- **Implicaciones:**
+  - La etiqueta se sube a GitHub con `git push origin prototipo-2026-03`, además del push normal.
+  - Siguen pendientes, aparte de esta decisión: cambiar la contraseña de PostgreSQL (R-15), borrar los *user-secrets* del prototipo y borrar el respaldo `.bundle` con el historial original.
 
 ---
 

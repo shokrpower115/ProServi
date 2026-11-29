@@ -19,6 +19,9 @@ Actualizado: 2026-11-28. Plan vigente en [PS-000 §4](PS-000-indice-y-convencion
 - [ ] Crear la cuenta de Azure **justo antes del primer despliegue** (aprox. 2.ª–3.ª semana de diciembre), no antes: el crédito de 30 días y los servicios gratis de 12 meses cuentan desde el registro. Antes de registrarse, revisar en la página de servicios gratuitos si App Service y PostgreSQL Flexible B1ms están incluidos. Al crearla, configurar una alerta de presupuesto en *Cost Management* (p. ej., $500 MXN) y confirmar precios con la calculadora (ADR-09).
 - [ ] Elegir y registrar el **dominio** (pendiente de D-30).
 - [ ] Cambiar la contraseña de PostgreSQL (R-15).
+- [ ] Subir la etiqueta del prototipo: `git push origin prototipo-2026-03` (D-32).
+- [ ] Borrar los *user-secrets* del prototipo, que guardan la cadena de conexión y la clave JWT antiguas: carpeta `%APPDATA%\Microsoft\UserSecrets\eb7e22f6-0b32-4a8d-89bc-1cc2e39cf032` (D-32).
+- [ ] Borrar `C:\dev\ProServi-respaldo-historial-2026-10-09.bundle` (contiene la contraseña antigua) cuando confirmes que GitHub tiene todo.
 - [ ] Reclutar 2 plomeros y 1 electricista antes del 2027-03-15 (R-02, D-31).
 - [ ] Agendar la sesión con el asesor experto para el árbol de preguntas (D-17).
 - [ ] Reservar presupuesto para la asesoría legal (E-05, R-11).

@@ -15,5 +15,6 @@ El registro completo y único vive en [PS-001](PS-001-registro-decisiones.md) (D
 | 2026-11-28 | [D-29](PS-001-registro-decisiones.md#d-29--alcance-y-reglas-del-mvp-base-ps-020-10): alcance y reglas del MVP base (PS-020 1.0) | Base para decidir el stack en PS-050 |
 | 2026-11-28 | [D-30](PS-001-registro-decisiones.md#d-30--stack-y-arquitectura-del-mvp-base-aprueba-p-09-y-p-11): stack del MVP base: monolito modular, Razor Pages + htmx, .NET 10, PostgreSQL, Identity, Azure | Lo puede construir y operar una persona que domina .NET, dentro del presupuesto |
 | 2026-11-28 | [D-31](PS-001-registro-decisiones.md#d-31--calendario-de-construcción-y-periodo-de-prueba-resuelve-el-pendiente-de-d-27): construcción del 2026-12-07 al 2027-03-14; prueba del 2027-03-15 al 2027-05-09; puerta la semana del 2027-05-10 | Extremo alto de la estimación de PS-050, por las fiestas |
+| 2026-11-28 | [D-32](PS-001-registro-decisiones.md#d-32--se-elimina-el-prototipo-del-árbol-de-trabajo-complementa-d-21): se elimina el prototipo del árbol; queda en la etiqueta `prototipo-2026-03` | No se reutiliza y dejaba dos soluciones en el repositorio |
 
 Decisiones anteriores (D-01 a D-21): ver el [resumen de PS-001](PS-001-registro-decisiones.md#1-resumen).

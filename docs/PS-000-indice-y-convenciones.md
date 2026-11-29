@@ -60,7 +60,7 @@
 | `docs/archivo/2026-03-prototipo/` | 16 documentos de la visión anterior (catálogo, escrow, disputas) | **No vigente.** Solo insumo histórico |
 | `docs/archivo/2026-11-kit-inicial/` | 5 documentos del kit inicial (`01-vision` a `05-confianza`); el zip original está en `_archivo/` | **No vigente** (D-23). Lo útil se trasladó a PS-010 §6.2 y §8 |
 | `CLAUDE.md`, `docs/decisiones.md`, `docs/pendientes.md` | Puerta de entrada para Claude Code, índice de decisiones con enlaces y pendientes de la siguiente sesión | Vigentes (D-22, D-23). No sustituyen a PS-001 ni a PS-000 |
-| `backend/`, `frontend/`, `database/` | Prototipo de código: login y registro (.NET 9 + Angular 21 + PostgreSQL) | **Congelado** (D-21). No se le agregan funciones |
+| Etiqueta Git `prototipo-2026-03` | Prototipo de código: login y registro (.NET 9 + Angular 21 + PostgreSQL), antes en `backend/`, `frontend/` y `database/` | **No vigente** (D-21, D-32). Fuera del árbol; se recupera con `git checkout prototipo-2026-03` |
 
 ## 4. Plan vigente (D-27)
 

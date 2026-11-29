@@ -96,7 +96,7 @@
 
 ### R-12 — Arquitectura sobredimensionada
 - Decisiones en formato ADR basadas en requisitos y recursos reales (PS-050).
-- Antecedente: el prototipo usa 4 proyectos .NET para un solo login. Quedó congelado (D-21).
+- Antecedente: el prototipo usaba 4 proyectos .NET para un solo login. Quedó congelado (D-21) y se eliminó del árbol (D-32). El MVP usa un monolito modular (D-30).
 
 ### R-13 — Dependencia de una persona
 - Dimensionar el piloto para 10–20 h/semana. Orientativo: 3–8 contrataciones intermediadas por semana como máximo.

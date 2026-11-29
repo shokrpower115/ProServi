@@ -91,7 +91,7 @@
 ### ADR-10 — Repositorio, CI y despliegue
 
 - **Propuesta:**
-  - Una solución nueva en `src/ProServi.Web` y `tests/ProServi.Tests`, en este mismo repositorio. El prototipo (`backend/`, `frontend/`, `database/`) se queda congelado y sin tocar (D-21).
+  - Una solución nueva en `src/ProServi.Web` y `tests/ProServi.Tests`, en este mismo repositorio. El prototipo se eliminó del árbol y queda en la etiqueta `prototipo-2026-03` (D-21, D-32).
   - **GitHub Actions:** compila y corre las pruebas en cada push; despliega a producción al hacer merge a `main`.
   - Secretos: `dotnet user-secrets` en local y la configuración de App Service en producción. Nunca en el repositorio (R-15).
   - Registro de errores con el logging de .NET, visible en Azure. Application Insights en su plan gratuito si hace falta.
