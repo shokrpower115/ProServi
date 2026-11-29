@@ -2,10 +2,17 @@
 
 Actualizado: 2026-11-28. Plan vigente en [PS-000 §4](PS-000-indice-y-convenciones.md) (D-27, D-31): construcción desde el 2026-12-07 hasta el 2027-03-14; periodo de prueba del 2027-03-15 al 2027-05-09.
 
-## Siguiente sesión (propuesta): arranque de la fase B, a partir del 2026-12-07
-1. **Base técnica (PS-050 ADR-03, 05 y 10):** crear la solución en `src/ProServi.Web` y `tests/ProServi.Tests` con .NET 10, Razor Pages, Identity y PostgreSQL local; primera migración; CI en GitHub Actions.
-2. **Modelo de datos** inicial a partir de PS-020 §3, desde cero (D-21).
-3. Primer despliegue a Azure, cuando la base local funcione. La cuenta se crea en ese momento (ver acciones del fundador).
+## Avance de la fase B (iniciada el 2026-11-28, antes de lo previsto en D-31)
+- [x] Solución `ProServi.slnx`: `src/ProServi.Web` (Razor Pages, .NET 10) y `tests/ProServi.Tests` (xUnit); carpetas de módulos M1–M8.
+- [x] PostgreSQL con EF Core 10 + Npgsql (snake_case); Identity con cookies y roles Cliente, Prestador y Administrador; migración `Inicial` aplicada a la base local `proservi`.
+- [x] CI en GitHub Actions (`.github/workflows/ci.yml`): compila y prueba en cada push.
+- Nota: los paquetes se fijan en 10.x; los 11.0 (ya publicados) no son compatibles con net10.0 (ADR-03).
+
+## Siguiente sesión (propuesta)
+1. **Modelo de datos** de los módulos a partir de PS-020 §3, desde cero (D-21): solicitud, historial de estados, candidatura, acuerdo, evaluación, perfil y verificación del prestador.
+2. **M1, formulario guiado:** formato del árbol de preguntas como configuración (D-29) y primer árbol de prueba, mientras llega el definitivo del asesor experto.
+3. **M2, cuentas:** traducir y adaptar las páginas de Identity (hoy en inglés) y pedir el nombre y el teléfono con WhatsApp.
+4. Primer despliegue a Azure cuando la base local funcione. La cuenta se crea en ese momento (ver acciones del fundador).
 
 ## Antes o en paralelo (fase A residual y fase B)
 - **PS-021 y PS-022, lo mínimo:** reglas que falten para construir y requisitos básicos de seguridad y privacidad (qué se cifra, cuánto tiempo se guarda, quién accede).
@@ -16,10 +23,11 @@ Actualizado: 2026-11-28. Plan vigente en [PS-000 §4](PS-000-indice-y-convencion
 
 ## Acciones del fundador
 - [x] Instalar el SDK de .NET 10: 10.0.404, fijado en `global.json` (2026-11-28).
-- [ ] Crear la base local: ejecutar el script de `psql` que crea `proservi` y `proservi_app` y cambia la contraseña de `postgres` (R-15). PostgreSQL 17 escucha en el puerto 5432 y su servicio arranca en modo manual.
+- [x] Base local `proservi` con el usuario `proservi_app`; contraseña de `postgres` cambiada (R-15). PostgreSQL 17 escucha en el puerto 5432; su servicio arranca en modo **manual** (hay que iniciarlo tras reiniciar el equipo).
+- [x] Cadena de conexión `ConnectionStrings:ProServi` guardada en los *user-secrets* de `ProServi.Web`.
+- [ ] Iniciar sesión en la GitHub CLI (`gh auth login`) para poder revisar las ejecuciones del CI desde la terminal.
 - [ ] Crear la cuenta de Azure **justo antes del primer despliegue** (aprox. 2.ª–3.ª semana de diciembre), no antes: el crédito de 30 días y los servicios gratis de 12 meses cuentan desde el registro. Antes de registrarse, revisar en la página de servicios gratuitos si App Service y PostgreSQL Flexible B1ms están incluidos. Al crearla, configurar una alerta de presupuesto en *Cost Management* (p. ej., $500 MXN) y confirmar precios con la calculadora (ADR-09).
 - [ ] Registrar el dominio **proservi.mx**, ya elegido (D-30). Antes, confirmar que esté disponible y cuánto cuesta.
-- [ ] Cambiar la contraseña de PostgreSQL (R-15).
 - [x] Subir la etiqueta del prototipo `prototipo-2026-03` a GitHub (D-32), hecho el 2026-11-28.
 - [ ] Borrar los *user-secrets* del prototipo, que guardan la cadena de conexión y la clave JWT antiguas: carpeta `%APPDATA%\Microsoft\UserSecrets\eb7e22f6-0b32-4a8d-89bc-1cc2e39cf032` (D-32).
 - [ ] Borrar `C:\dev\ProServi-respaldo-historial-2026-10-09.bundle` (contiene la contraseña antigua) cuando confirmes que GitHub tiene todo.
