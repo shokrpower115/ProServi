@@ -2,7 +2,7 @@
 
 | Campo | Valor |
 |---|---|
-| Estado | Aprobado 1.0 |
+| Estado | Aprobado 1.1 (M8 y M9 por D-33) |
 | Fecha | 2026-11-28 |
 | Responsable | Moisés Barraza (fundador) |
 | Depende de | PS-010 (§5 flujo, §6.2 alcance), PS-001 (D-04 a D-09, D-13, D-16 a D-19, D-24, D-25, D-27, D-28, D-29) |
@@ -24,6 +24,8 @@
 Fuera del MVP base: visitantes que navegan perfiles (no hay catálogo, D-04), empresas y condominios.
 
 ## 2. Módulos
+
+M1 a M8 son funcionales; M9 es la forma de entrega en el teléfono (D-33).
 
 ### M1 — Formulario guiado del problema (D-04, H-02, R-09)
 
@@ -108,8 +110,15 @@ Además: especialidades y disponibilidad (activo o pausado). El prestador edita 
 ### M8 — Notificaciones
 
 - **DECISIÓN (D-29):** solo por correo en el MVP base, para eventos de cambio de estado: nueva solicitud para el prestador, aceptación, terminado, recordatorio de confirmación y evaluación pendiente.
+- **Notificaciones push web (D-33)** para el prestador que instaló la PWA: nueva solicitud y plazo de 24 h por vencer. El prestador las activa desde su perfil; si no las activa, recibe solo correo.
 - El contacto directo va por WhatsApp con un enlace `wa.me`, sin API de pago.
 - Las notificaciones por WhatsApp o SMS quedan para después.
+
+### M9 — Aplicación instalable (PWA, D-33)
+
+- La aplicación se puede **instalar** desde el navegador del teléfono ("Agregar a pantalla de inicio"), con ícono, nombre y pantalla completa.
+- Se invita a instalarla al **prestador** al aceptar su invitación. Al cliente no se le pide: puede usarla como web desde el enlace de WhatsApp.
+- Sin funcionamiento sin conexión en la primera versión: si no hay red, se muestra un aviso claro.
 
 ## 3. Datos principales (conceptual)
 
@@ -133,6 +142,9 @@ El modelo de datos detallado se diseña en PS-050, desde cero (D-21).
 | M6 perfil con 4 bloques | ✅ | Sin fotos de portafolio (solo texto) |
 | M7 administración | ✅ | Métricas por consulta directa a la base de datos en lugar de exportación |
 | M8 notificaciones por correo | ✅ | Sin recordatorios automáticos: el administrador avisa a mano |
+| M8 notificaciones push para el prestador (D-33) | ✅ | **Primer recorte:** solo correo |
+| M9 PWA instalable (D-33) | ✅ | — (bajo costo) |
+| Publicación en Google Play (TWA) | ❌ después de la puerta (D-33) | — |
 | Fotos del problema en la solicitud | ❌ después | — |
 | Página pública del prestador | ❌ (D-04) | — |
 | Pagos, chat, app nativa, IA | ❌ (PS-010 §6.2) | — |

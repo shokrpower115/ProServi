@@ -2,7 +2,7 @@
 
 | Campo | Valor |
 |---|---|
-| Estado | Aprobado 1.4 (D-22 a D-31) |
+| Estado | Aprobado 1.5 (D-22 a D-33) |
 | Fecha | 2026-11-28 |
 | Responsable | Moisés Barraza (fundador) |
 | Depende de | — |
@@ -51,6 +51,7 @@
 | D-30 | Stack y arquitectura del MVP base (PS-050 1.0; aprueba P-09 y P-11) | 2026-11-28 | Vigente |
 | D-31 | Calendario: construcción desde el 2026-12-07; periodo de prueba objetivo desde el 2027-03-15 | 2026-11-28 | Vigente |
 | D-32 | Se elimina el prototipo del árbol de trabajo; queda en la etiqueta `prototipo-2026-03` | 2026-11-28 | Vigente |
+| D-33 | El MVP base es una PWA instalable en el teléfono; app nativa solo después de la puerta | 2026-11-28 | Vigente |
 
 ---
 
@@ -340,7 +341,7 @@ Se tomaron en el *Prompt maestro de contexto v1.0* y se migraron desde el análi
   - **ADR-09:** **Azure** (App Service B1, PostgreSQL Flexible B1ms y Blob Storage, región Mexico Central), unos $580–690 MXN al mes, por confirmar antes de contratar.
   - **ADR-10:** solución nueva en `src/` y `tests/`; CI y despliegue con GitHub Actions; el prototipo no se toca (D-21).
 - **Alternativas descartadas:** las de cada ADR en PS-050. En hosting: Render o Railway (más barato, menos directo para .NET) y VPS (el fundador tendría que operar respaldos, parches y seguridad, D-14).
-- **PENDIENTE:** nombre de dominio.
+- ~~**PENDIENTE:** nombre de dominio.~~ Elegido **proservi.mx** (2026-11-28), sujeto a que esté disponible al registrarlo.
 
 ### D-31 — Calendario de construcción y periodo de prueba (resuelve el pendiente de D-27)
 
@@ -371,6 +372,25 @@ Se tomaron en el *Prompt maestro de contexto v1.0* y se migraron desde el análi
 - **Implicaciones:**
   - La etiqueta se sube a GitHub con `git push origin prototipo-2026-03`, además del push normal.
   - Siguen pendientes, aparte de esta decisión: cambiar la contraseña de PostgreSQL (R-15), borrar los *user-secrets* del prototipo y borrar el respaldo `.bundle` con el historial original.
+
+### D-33 — El MVP base es una PWA instalable (ajusta PS-010 §6.2, PS-020 y PS-050)
+
+- **Fecha:** 2026-11-28
+- **Contexto:** el fundador planteó ofrecer ProServi como app de teléfono, para que el usuario la descargue y tenga todo desde el celular.
+- **Decisión:**
+  - La aplicación web del MVP base (Razor Pages, D-30) se construye como **PWA**: se instala desde el navegador en la pantalla de inicio, con ícono propio y en pantalla completa.
+  - **Notificaciones push web** para el prestador (nueva solicitud, plazo de 24 h por vencer), además del correo. Son el **primer recorte** si el calendario aprieta (PS-020 §4).
+  - **Ruta a tienda:** si la puerta (D-25) aprueba seguir, la misma PWA se publica en **Google Play** como TWA (*Trusted Web Activity*), con un pago único de ~$25 USD, sin reescribir. En iPhone se instala desde el navegador.
+  - **App nativa** (por ejemplo, .NET MAUI): solo después de la puerta y si los datos la justifican. El monolito puede exponer una API para ella sin desechar lo construido.
+- **Motivo:**
+  - Para el **cliente**, con un problema ocasional y no urgente, abrir un enlace de WhatsApp tiene menos fricción que descargar una app (P-07).
+  - Para el **prestador**, usuario frecuente que debe responder en 24 h (H-04), la app instalada con notificaciones sí aporta.
+  - Cuesta ~15–20 h más, frente a 80–150 h de una app nativa con su API.
+- **Alternativas descartadas:**
+  - App nativa con .NET MAUI desde el inicio: duplica el trabajo, iOS requiere una Mac y $99 USD al año, y cada actualización pasa por revisión de la tienda. No cabe en D-31.
+  - Flutter o React Native: lenguaje y ecosistema nuevos (D-14).
+  - Publicar en la App Store envolviendo la web: Apple suele rechazar estas apps por funcionalidad mínima.
+- **Implicaciones:** PS-010 §6.2, PS-020 (M8 y §4) y PS-050 (ADR-11 y estimación) se actualizan. La estimación sube a ~160–235 h: en el extremo alto excede las 14 semanas de D-31, y la regla de D-31 aplica (recortar antes de mover la fecha).
 
 ---
 

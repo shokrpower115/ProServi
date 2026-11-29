@@ -15,9 +15,10 @@ Actualizado: 2026-11-28. Plan vigente en [PS-000 §4](PS-000-indice-y-convencion
 - PS-011 Plan de validación con el MVP, antes del 2027-03-15. Incluye los insumos del kit (PS-010 §8, D-23).
 
 ## Acciones del fundador
-- [ ] Instalar el SDK de .NET 10 (antes del 2026-12-07).
+- [x] Instalar el SDK de .NET 10: 10.0.404, fijado en `global.json` (2026-11-28).
+- [ ] Crear la base local: ejecutar el script de `psql` que crea `proservi` y `proservi_app` y cambia la contraseña de `postgres` (R-15). PostgreSQL 17 escucha en el puerto 5432 y su servicio arranca en modo manual.
 - [ ] Crear la cuenta de Azure **justo antes del primer despliegue** (aprox. 2.ª–3.ª semana de diciembre), no antes: el crédito de 30 días y los servicios gratis de 12 meses cuentan desde el registro. Antes de registrarse, revisar en la página de servicios gratuitos si App Service y PostgreSQL Flexible B1ms están incluidos. Al crearla, configurar una alerta de presupuesto en *Cost Management* (p. ej., $500 MXN) y confirmar precios con la calculadora (ADR-09).
-- [ ] Elegir y registrar el **dominio** (pendiente de D-30).
+- [ ] Registrar el dominio **proservi.mx**, ya elegido (D-30). Antes, confirmar que esté disponible y cuánto cuesta.
 - [ ] Cambiar la contraseña de PostgreSQL (R-15).
 - [x] Subir la etiqueta del prototipo `prototipo-2026-03` a GitHub (D-32), hecho el 2026-11-28.
 - [ ] Borrar los *user-secrets* del prototipo, que guardan la cadena de conexión y la clave JWT antiguas: carpeta `%APPDATA%\Microsoft\UserSecrets\eb7e22f6-0b32-4a8d-89bc-1cc2e39cf032` (D-32).

@@ -2,7 +2,7 @@
 
 | Campo | Valor |
 |---|---|
-| Estado | Aprobado 1.0 (D-30) |
+| Estado | Aprobado 1.1 (D-30; ADR-11 por D-33) |
 | Fecha | 2026-11-28 |
 | Responsable | Moisés Barraza (fundador) |
 | Depende de | PS-020 1.0, PS-001 (D-14, D-21, D-27 a D-29; P-09, P-11) |
@@ -96,6 +96,17 @@
   - Secretos: `dotnet user-secrets` en local y la configuración de App Service en producción. Nunca en el repositorio (R-15).
   - Registro de errores con el logging de .NET, visible en Azure. Application Insights en su plan gratuito si hace falta.
 
+### ADR-11 — PWA instalable y ruta a Google Play (D-33)
+
+- **Decisión:** la aplicación Razor Pages es una **PWA**:
+  - **Manifiesto web** (`manifest.webmanifest`) con nombre, íconos y colores (D-12), y modo `standalone`.
+  - **Service worker** mínimo: guarda en caché los archivos estáticos y muestra una página de "sin conexión". No hay funcionamiento sin conexión.
+  - **Push web con VAPID** desde el servidor (por ejemplo, con la librería `WebPush` para .NET), sin servicios de terceros de pago. Las suscripciones se guardan por prestador. Android y escritorio las reciben; iPhone solo si la PWA está instalada (iOS 16.4 o posterior).
+  - Requiere **HTTPS**, que ya da App Service (ADR-09).
+- **Después de la puerta:** empaquetado como **TWA** (con Bubblewrap o PWABuilder) para Google Play, con verificación del dominio mediante `assetlinks.json` en `proservi.mx`.
+- **Alternativas descartadas:** las de D-33 (MAUI, Flutter, React Native, App Store).
+- **Consecuencias:** cada página debe verse bien en pantalla completa en el celular, sin depender de los botones del navegador. Se cuida desde PS-040.
+
 ## 2. Costo mensual estimado (opción A)
 
 | Concepto | Aprox. USD/mes | Aprox. MXN/mes |
@@ -125,13 +136,14 @@ Estimación gruesa, en horas de trabajo efectivo, para quien domina .NET y apren
 | M6 Perfil del prestador y fotos | 12–18 |
 | M7 Administración, incidencias y exportación de métricas | 20–30 |
 | M8 Notificaciones por correo | 6–10 |
+| M9 PWA: manifiesto, service worker y push web (D-33) | 14–22 |
 | Ajustes en celular, pruebas y correcciones | 20–30 |
-| **Total** | **~145–215 h** |
+| **Total** | **~160–235 h** |
 
-A 10–20 h por semana son **de 8 a 20 semanas**. Con un ritmo realista de ~15 h por semana, unas **11 a 14 semanas**. Si el calendario aprieta, se aplican los recortes de PS-020 §4.
+A 10–20 h por semana son **de 8 a 24 semanas**. Con un ritmo realista de ~15 h por semana, unas **11 a 16 semanas**. El extremo alto excede las 14 semanas de D-31. Si el calendario aprieta, se aplican los recortes de PS-020 §4, empezando por las notificaciones push (D-33).
 
 ## 4. Preguntas pendientes
 
-- PENDIENTE: nombre de dominio (`proservi.mx`, `proservi.com.mx`, otro). Hay que revisar disponibilidad y costo.
+- Dominio elegido: **proservi.mx** (D-30). PENDIENTE: confirmar disponibilidad y costo al registrarlo.
 - Calendario resultante: D-31.
 - PENDIENTE (PS-022): requisitos mínimos de seguridad y privacidad: qué datos se cifran, cuánto tiempo se guardan, quién accede a qué.

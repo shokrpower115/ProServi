@@ -36,12 +36,12 @@
 | ID | Documento | Estado | Depende de |
 |---|---|---|---|
 | PS-000 | [Índice maestro y convenciones](PS-000-indice-y-convenciones.md) | Aprobado 1.0 | — |
-| PS-001 | [Registro de decisiones](PS-001-registro-decisiones.md) | Aprobado 1.4 | — |
+| PS-001 | [Registro de decisiones](PS-001-registro-decisiones.md) | Aprobado 1.5 | — |
 | PS-002 | [Registro de hipótesis y experimentos](PS-002-registro-hipotesis.md) | Aprobado 1.1 | — |
 | PS-003 | [Registro de riesgos](PS-003-registro-riesgos.md) | Aprobado 1.1 | — |
-| PS-010 | [Definición de producto](PS-010-definicion-producto.md) | Aprobado 1.1 | PS-001, PS-002 |
-| PS-020 | [Especificación funcional del MVP base](PS-020-especificacion-funcional.md) | Aprobado 1.0 | PS-010 |
-| PS-050 | [Arquitectura técnica y stack (ADR; P-09, P-11)](PS-050-arquitectura-tecnica.md) | Aprobado 1.0 | PS-020 |
+| PS-010 | [Definición de producto](PS-010-definicion-producto.md) | Aprobado 1.2 | PS-001, PS-002 |
+| PS-020 | [Especificación funcional del MVP base](PS-020-especificacion-funcional.md) | Aprobado 1.1 | PS-010 |
+| PS-050 | [Arquitectura técnica y stack (ADR; P-09, P-11)](PS-050-arquitectura-tecnica.md) | Aprobado 1.1 | PS-020 |
 | PS-021 | Reglas de negocio | Pendiente (fase A, lo mínimo) | PS-020 |
 | PS-022 | Requisitos no funcionales, seguridad y privacidad | Pendiente (fase A, lo mínimo) | PS-020, PS-060 |
 | PS-040 | UX/UI y sistema de diseño | Pendiente (fase B) | PS-020 |

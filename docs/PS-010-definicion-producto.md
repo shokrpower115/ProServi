@@ -2,7 +2,7 @@
 
 | Campo | Valor |
 |---|---|
-| Estado | Aprobado 1.1 (orden de construcción ajustado por D-27) |
+| Estado | Aprobado 1.2 (orden por D-27; PWA por D-33) |
 | Fecha | 2026-11-28 |
 | Responsable | Moisés Barraza (fundador) |
 | Depende de | PS-001 (D-01 a D-27), PS-002 (H-01 a H-10) |
@@ -132,7 +132,7 @@ El MVP base se construye **antes** del periodo de prueba (D-27). Es funcional pe
 - ❌ Garantías (D-09)
 - ❌ Planes VIP, ProServi Empresas, publicidad o patrocinios
 - ❌ Recomendación con IA o algoritmo avanzado (P-08)
-- ❌ App móvil nativa (primero web adaptable a celular)
+- ❌ App móvil nativa. En su lugar, la web se construye como **PWA instalable** en el teléfono; Google Play (TWA) después de la puerta (D-33)
 - ❌ Chat interno (la comunicación sigue por WhatsApp o teléfono)
 - ❌ Emergencias (D-08)
 - ❌ Ciudades distintas de Culiacán (D-03)
