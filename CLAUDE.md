@@ -10,6 +10,7 @@ Plataforma que ayuda a hogares de **Culiacán, Sinaloa** (D-03) a resolver un pr
 - No se prometen garantías (D-09).
 
 ## Estado actual
+- **Fase actual: B (construcción), iniciada el 2026-11-28.** La base técnica está lista: solución, PostgreSQL, Identity con roles y CI. Detalle en la bitácora del 2026-11-28.
 - **Plan (D-27, D-31):** construir primero un MVP base funcional pero no perfecto, luego hacer un periodo de prueba con usuarios reales sobre él, y después la puerta de seguir, ajustar o pivotar (D-25). Fases en PS-000 §4:
   - B. Construcción: 2026-12-07 a 2027-03-14.
   - C. Periodo de prueba: 2027-03-15 a 2027-05-09.
